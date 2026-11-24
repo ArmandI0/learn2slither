@@ -1,3 +1,5 @@
+
+
 namespace Learn2Slither.src
 {
     /// <summary>
@@ -25,5 +27,14 @@ namespace Learn2Slither.src
         public Position Down() => new(X, Y + 1);
         public Position Left() => new(X - 1, Y);
         public Position Right() => new(X + 1, Y);
+    }
+
+
+    public enum Direction
+    {
+        Up,
+        Right,
+        Down,
+        Left
     }
 }

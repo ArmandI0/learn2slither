@@ -14,12 +14,12 @@ namespace Learn2Slither.src
             {
                 new Position( Random.Shared.Next(0, ManageWindow.gridSize), Random.Shared.Next(0, ManageWindow.gridSize))  
             };
-            int diretion = Random.Shared.Next(0, 4);
+            int direction = Random.Shared.Next(0, 4);
             Position newPosition;
 
             while(_snakeBody.Count < 3)
             {
-                newPosition = diretion switch
+                newPosition = direction switch
                 {
                     0 => _snakeBody[0].Up(),
                     1 => _snakeBody[0].Right(),
@@ -28,24 +28,37 @@ namespace Learn2Slither.src
                 };
                 if (newPosition.OutOfMap(ManageWindow.gridSize) == true || Hit(newPosition) == true)
                 {
-                    diretion++;
-                    if (diretion > 3) {diretion = 0;}
+                    direction++;
+                    if (direction > 3) {direction = 0;}
                 }
                 else
                 {
                     _snakeBody.Insert(0, newPosition);
-                    diretion = Random.Shared.Next(0, 4);
+                    direction = Random.Shared.Next(0, 4);
                 }
             }
         }
         /// <summary>
         /// Check permettant de savoir si la case fait partie du serpent
         /// </summary>
-        /// <param name="cell"></param>
+        /// <param name="pos"></param>
         /// <returns> True si la case fait partie du serpent, sinon false </returns>
-        public Boolean Hit(Position cell)
+        public Boolean Hit(Position pos)
         {
-            return _snakeBody.Contains(cell);
+            return _snakeBody.Contains(pos);
+        }
+
+
+        /// Ajouter une fonction Move
+        public void Move(Position Pos)
+        {
+            _snakeBody.Insert(0, Pos);
+            _snakeBody.RemoveAt(_snakeBody.Count - 1);
+        }
+
+        public Position GetSnakeHead()
+        {
+            return _snakeBody[0];
         }
     }
 }
