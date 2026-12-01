@@ -13,7 +13,6 @@ namespace Learn2Slither.src
     {
         public Map map { get ; } = new(10);
         public Snake snake { get ; } = new Snake();
-        private GameStatus _status = GameStatus.Nothing;
         private Position[] posAvailable = new Position[100];
 
         /// Init Game 
@@ -24,10 +23,10 @@ namespace Learn2Slither.src
             GenerateApple(CellType.RedApple);
         }
 
-        public void ManageGame(Direction moveDir)
+        public GameStatus ManageGame(Direction moveDir)
         {
             Position newPosition = snake.GetSnakeHead();
-
+            GameStatus status; 
             newPosition = moveDir switch
             {
                 Direction.Up => newPosition.Up(),
@@ -39,27 +38,28 @@ namespace Learn2Slither.src
 
             if (newPosition.OutOfMap(map.Size) == true || snake.Hit(newPosition) == true)
             {
-                _status = GameStatus.GameOver;
+                status = GameStatus.GameOver;
             }
             if(map.GetCell(newPosition) == CellType.GreenApple)
             {
                 snake.EatGreenApple(newPosition);
-                _status = GameStatus.EatGreenApple;
+                status = GameStatus.EatGreenApple;
             }
             else if(map.GetCell(newPosition) == CellType.RedApple)
             {
                 snake.EatRedApple(newPosition);
-                _status = GameStatus.EatGreenApple;
+                status = GameStatus.EatGreenApple;
                 if (snake.Body.Count == 0)
                 {
-                    _status = GameStatus.GameOver;
+                    status = GameStatus.GameOver;
                 }
             }
             else
             {
                 snake.Move(newPosition);
-                _status = GameStatus.Nothing;
+                status = GameStatus.Nothing;
             }
+            return status;
         }
 
         private void GenerateApple(CellType appleType)
@@ -80,7 +80,6 @@ namespace Learn2Slither.src
             }
         }
 
-        public GameStatus GameOver() => _status;
     }
 }
 

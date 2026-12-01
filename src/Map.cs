@@ -5,7 +5,8 @@ namespace Learn2Slither.src
     {
         Empty,      // Valeur 0 : toutes les cases auront cette valeur par défaut !
         GreenApple,
-        RedApple
+        RedApple,
+        Wall,
     }
 
     public class Map
@@ -19,9 +20,22 @@ namespace Learn2Slither.src
             _grid = new CellType[size, size];
         }
 
-        public CellType GetCell(int x, int y) => _grid[x, y];
-        public CellType GetCell(Position pos) => _grid[pos.X, pos.Y];
-
+        public CellType GetCell(int x, int y)
+        {
+            if (x < 0|| y < 0  || x >= Size || y >= Size)
+            {
+                return CellType.Wall;
+            }
+            return _grid[x, y];
+        }
+        public CellType GetCell(Position pos)
+        {
+            if (pos.OutOfMap(Size))
+            {
+                return CellType.Wall;
+            }
+            return _grid[pos.X, pos.Y];
+        }
         public void SetCell(Position pos, CellType type) => _grid[pos.X, pos.Y] = type;
         public IEnumerable<Position> AllPositions()
         {
