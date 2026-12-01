@@ -1,6 +1,7 @@
 using Raylib_cs;
 using System.Numerics;
 using System.Runtime.InteropServices;
+using System.Security.Cryptography.X509Certificates;
 namespace Learn2Slither.src
 {
     class ManageWindow
@@ -54,10 +55,23 @@ namespace Learn2Slither.src
             {
                 for (int x = 0; x < gridSize; x++)
                 {
-                    // 1. Fond d'herbe sur chaque case (avec léger effet damier)
                     Rectangle dest = new(x * cellSize, y * cellSize, cellSize, cellSize);
-                    Color grassTint = (x + y) % 2 == 0 ? Color.White : new Color(230, 242, 230, 255);
-                    Raylib.DrawTexturePro(_background, grassSource, dest, Vector2.Zero, 0f, grassTint);
+                    CellType type = map.GetCell(x, y);
+
+                    if (type == CellType.GreenApple)
+                    {
+                        Raylib.DrawRectangleRec(dest, Color.Green);
+                    }
+                    else if (type == CellType.RedApple)
+                    {
+                        Raylib.DrawRectangleRec(dest, Color.Red);
+                    }
+                    else
+                    {
+                        // 1. Fond d'herbe sur chaque case (avec léger effet damier)
+                        Color grassTint = (x + y) % 2 == 0 ? Color.White : new Color(230, 242, 230, 255);
+                        Raylib.DrawTexturePro(_background, grassSource, dest, Vector2.Zero, 0f, grassTint);
+                    }
                 }
             }
 

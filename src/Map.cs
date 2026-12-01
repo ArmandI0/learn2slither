@@ -19,6 +19,7 @@ namespace Learn2Slither.src
             _grid = new CellType[size, size];
         }
 
+        public CellType GetCell(int x, int y) => _grid[x, y];
         public CellType GetCell(Position pos) => _grid[pos.X, pos.Y];
 
         public void SetCell(Position pos, CellType type) => _grid[pos.X, pos.Y] = type;

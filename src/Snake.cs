@@ -56,6 +56,18 @@ namespace Learn2Slither.src
             _snakeBody.RemoveAt(_snakeBody.Count - 1);
         }
 
+        public void EatGreenApple(Position Pos)
+        {
+            _snakeBody.Insert(0, Pos);
+        }
+
+        public void EatRedApple(Position Pos)
+        {
+            _snakeBody.Insert(0, Pos);
+            _snakeBody.RemoveAt(_snakeBody.Count - 1);
+            _snakeBody.RemoveAt(_snakeBody.Count - 1);
+        }
+
         public Position GetSnakeHead()
         {
             return _snakeBody[0];

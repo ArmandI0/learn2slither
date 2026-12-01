@@ -1,16 +1,27 @@
+using System.Diagnostics.Contracts;
+
 namespace Learn2Slither.src
 {
+    public enum GameStatus
+    {
+        Nothing,
+        EatGreenApple,
+        EatRedApple,
+        GameOver,
+    }
     class Game
     {
         public Map map { get ; } = new(10);
         public Snake snake { get ; } = new Snake();
+        private GameStatus _status = GameStatus.Nothing;
         private Position[] posAvailable = new Position[100];
 
         /// Init Game 
-        public void InitGame()
+        public Game()
         {
-            /// Initialisation des pommes
-            
+            GenerateApple(CellType.GreenApple);
+            GenerateApple(CellType.GreenApple);
+            GenerateApple(CellType.RedApple);
         }
 
         public void ManageGame(Direction moveDir)
@@ -25,13 +36,29 @@ namespace Learn2Slither.src
                 _ => newPosition.Right(),
             };
 
+
             if (newPosition.OutOfMap(map.Size) == true || snake.Hit(newPosition) == true)
             {
-                
+                _status = GameStatus.GameOver;
+            }
+            if(map.GetCell(newPosition) == CellType.GreenApple)
+            {
+                snake.EatGreenApple(newPosition);
+                _status = GameStatus.EatGreenApple;
+            }
+            else if(map.GetCell(newPosition) == CellType.RedApple)
+            {
+                snake.EatRedApple(newPosition);
+                _status = GameStatus.EatGreenApple;
+                if (snake.Body.Count == 0)
+                {
+                    _status = GameStatus.GameOver;
+                }
             }
             else
             {
                 snake.Move(newPosition);
+                _status = GameStatus.Nothing;
             }
         }
 
@@ -52,6 +79,8 @@ namespace Learn2Slither.src
                 map.SetCell(applePos, appleType);
             }
         }
+
+        public GameStatus GameOver() => _status;
     }
 }
 

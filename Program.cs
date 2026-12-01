@@ -9,7 +9,7 @@ namespace Learn2Slither
             var window = new ManageWindow();
             var game = new Game();
 
-            while (!Raylib.WindowShouldClose())
+            while (!Raylib.WindowShouldClose()|| game.GameOver() == GameStatus.GameOver)
             {
                 if (Raylib.IsKeyPressed(KeyboardKey.Up))
                     game.ManageGame(Direction.Up);
