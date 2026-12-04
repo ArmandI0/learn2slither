@@ -15,7 +15,28 @@ namespace Learn2Slither
 
             bool stepByStep = false;    // Démarre en défilement continu
             float moveTimer = 0f;
-            float moveInterval = 0.10f; // 10 coups/seconde en mode continu
+            float moveInterval = 0.001f; // 10 coups/seconde en mode continu
+
+            bool isTraining = true;
+
+            if (args.Length > 0)
+            {   
+                string modelPath = args[0];
+                if (agent.LoadQTable(modelPath))
+                {
+                    Console.WriteLine($"Modèle chargé : {modelPath}");
+                    agent.SetEpsilon(0.0); // Exploitation pure
+                    isTraining = false;    // Ne modifie pas la Q-table chargée
+                }
+                else
+                {
+                    Console.WriteLine($"Impossible de charger le modèle : {modelPath}");
+                    return;
+                }
+            }
+
+
+
             while (!Raylib.WindowShouldClose())
             {
                 // Bascule entre mode continu et mode pas à pas
@@ -45,6 +66,7 @@ namespace Learn2Slither
                     }
                 }
 
+                bool isDone = false;
                 if (shouldStep)
                 {
                     int boardState = interpreter.GetState(game);
@@ -52,10 +74,15 @@ namespace Learn2Slither
 
                     GameStatus status = game.ManageGame(action);
                     double reward = interpreter.GetReward(status);
-                    bool isDone = (status == GameStatus.GameOver);
-                    int nextState = interpreter.GetState(game);
+                    isDone = (status == GameStatus.GameOver || game.snake.Body.Count == 0);
 
-                    agent.Update(boardState, action, reward, nextState, isDone);
+                    // On évite GetState() si le serpent est mort ou vide : Update n'utilise pas nextState quand isDone == true
+                    int nextState = isDone ? 0 : interpreter.GetState(game);
+
+                    if (isTraining)
+                    {
+                        agent.Update(boardState, action, reward, nextState, isDone);
+                    }
 
                     metrics.LastAction = action.ToString();
                     metrics.CurrentLength = game.snake.Body.Count;
@@ -64,6 +91,10 @@ namespace Learn2Slither
 
                     if (isDone)
                     {
+                        if (isTraining)
+                            agent.UpdateEpsilon();
+
+                        metrics.Epsilon = agent.epsilon;
                         metrics.Episode++;
                         game = new Game();
                     }
@@ -76,7 +107,10 @@ namespace Learn2Slither
                 window.DrawMetrics(metrics);
 
                 Raylib.EndDrawing();
+
             }
+            agent.ExportQTable("models/qtable.json");
+
         }
     }
 }

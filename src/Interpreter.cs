@@ -17,7 +17,7 @@ class Interpreter
         QState left  = GetDirectionState(game, -1, 0);
         QState right = GetDirectionState(game, 1, 0);
 
-        return ((int)up << 6) | ((int)right << 4) | ((int)down << 2) | (int)left;
+        return Agent.ConvertStateToKey(up, right, down, left);    
     }
 
     private QState GetDirectionState(Game game, int dx, int dy)
@@ -25,31 +25,46 @@ class Interpreter
         Position head = game.snake.GetSnakeHead();
         int x = head.X + dx;
         int y = head.Y + dy;
+        int i = 0;
 
-        while (true)
+while (true)
+    {
+        CellType type = game.map.GetCell(x, y);
+
+        if (game.snake.Hit(new Position(x, y)))
         {
-            CellType type = game.map.GetCell(x, y);
-            if (game.snake.Hit(new Position(x, y)) == true)
-            {
-                return QState.Danger;
-            }
-            switch (type)
-            {
-                case CellType.GreenApple:
-                    return QState.GreenApple;
-
-                case CellType.RedApple:
-                    return QState.RedApple;
-
-                case CellType.Wall:
-                    return QState.Danger;
-
-                case CellType.Empty:
-                    x += dx;
-                    y += dy;
-                    break;
-            }
+            if (i == 0) return QState.DangerAt1;
+            if (i == 1) return QState.DangerAt2;
+            return QState.Nothing; // Le corps bloque la vue derrière lui
         }
+
+        switch (type)
+        {
+            case CellType.GreenApple:
+                return QState.GreenApple;
+
+            case CellType.RedApple:
+                if (i == 0)
+                    return QState.RedApple;
+                x += dx;
+                y += dy;
+                break;
+
+            case CellType.Wall:
+                if (i == 0) return QState.DangerAt1;
+                if (i == 1) return QState.DangerAt2;
+                return QState.Nothing;
+
+            case CellType.Empty:
+                x += dx;
+                y += dy;
+                break;
+
+            default:
+                return QState.Nothing;
+        }
+        i++;
+    }
     }
 
     public double GetReward(GameStatus status)
@@ -57,8 +72,8 @@ class Interpreter
         return status switch
         {
             GameStatus.Nothing => -0.1,
-            GameStatus.EatGreenApple => 10.0,
-            GameStatus.EatRedApple => -2,
+            GameStatus.EatGreenApple => 20.0,
+            GameStatus.EatRedApple => -10,
             GameStatus.GameOver => -50,
         };
     }

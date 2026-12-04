@@ -38,12 +38,14 @@ namespace Learn2Slither.src
 
             if (newPosition.OutOfMap(map.Size) == true || snake.Hit(newPosition) == true)
             {
-                status = GameStatus.GameOver;
+                return GameStatus.GameOver;
             }
             if(map.GetCell(newPosition) == CellType.GreenApple)
             {
                 snake.EatGreenApple(newPosition);
                 status = GameStatus.EatGreenApple;
+                map.SetCell(newPosition, CellType.Empty);
+                GenerateApple(CellType.GreenApple);
             }
             else if(map.GetCell(newPosition) == CellType.RedApple)
             {
@@ -51,8 +53,10 @@ namespace Learn2Slither.src
                 status = GameStatus.EatGreenApple;
                 if (snake.Body.Count == 0)
                 {
-                    status = GameStatus.GameOver;
+                    return GameStatus.GameOver;
                 }
+                map.SetCell(newPosition, CellType.Empty);
+                GenerateApple(CellType.RedApple);
             }
             else
             {
