@@ -179,6 +179,7 @@ namespace Learn2Slither.src
             DrawSectionTitle("PERFORMANCES", contentX, ref y);
             DrawStatLine("Episode :", $"{m.Episode}", contentX, contentWidth, ref y, Color.White);
             DrawStatLine("Longueur :", $"{m.CurrentLength}  (Max: {m.MaxLength})", contentX, contentWidth, ref y, new Color(110, 230, 140, 255));
+            DrawStatLine("Durée :", $"{m.CurrentDuration}  (Max: {m.MaxDuration})", contentX, contentWidth, ref y, Color.White);
             DrawStatLine("Pommes Vertes :", $"{m.GreenApples}", contentX, contentWidth, ref y, Color.Green);
             DrawStatLine("Pommes Rouges :", $"{m.RedApples}", contentX, contentWidth, ref y, Color.Red);
             y += 15;
@@ -252,6 +253,8 @@ namespace Learn2Slither.src
         public int Episode { get; set; }
         public int CurrentLength { get; set; }
         public int MaxLength { get; set; }
+        public int CurrentDuration { get; set; }
+        public int MaxDuration { get; set; }
         public int GreenApples { get; set; }
         public int RedApples { get; set; }
 

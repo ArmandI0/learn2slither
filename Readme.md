@@ -1,5 +1,20 @@
 
 
+## Entraîner ou évaluer le serpent
+
+```bash
+./snake -sessions 10 -save models/10sess.txt -visual off
+./snake -visual on -load models/100sess.txt -sessions 10 -dontlearn -step-by-step
+```
+
+Options disponibles :
+- `-sessions <nombre>` : nombre de parties.
+- `-save <chemin>` : sauvegarde de la Q-table.
+- `-load <chemin>` : chargement d'une Q-table.
+- `-visual <on|off>` : activation ou désactivation de Raylib.
+- `-dontlearn` : désactive les mises à jour de l'agent.
+- `-step-by-step` : avance pas à pas avec la touche flèche droite en mode visuel.
+
 ## Commandes dotnet utiles:
 
 - dotnet run => Build et run le programme

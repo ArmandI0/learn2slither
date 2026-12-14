@@ -1,43 +1,109 @@
-﻿using Learn2Slither.src;
+using Learn2Slither.src;
 using Raylib_cs;
+
 namespace Learn2Slither
 {
     class Program
     {
+        private const int MaxSessionSteps = 10000;
+
         static void Main(string[] args)
         {
-            bool gameOver = false;
-            var window = new ManageWindow();
+            if (!TryParseArguments(args, out RunOptions options, out string? error))
+            {
+                Console.WriteLine(error);
+                PrintUsage();
+                return;
+            }
+
             var game = new Game();
             var interpreter = new Interpreter();
             var agent = new Agent();
             var metrics = new TrainingMetrics();
 
-            bool stepByStep = false;
-            float moveTimer = 0f;
-            float moveInterval = 0.001f;
-
-            bool isTraining = true;
-
-            if (args.Length > 0)
-            {   
-                string modelPath = args[0];
+            if (!string.IsNullOrEmpty(options.LoadPath))
+            {
+                string modelPath = options.LoadPath;
                 if (agent.LoadQTable(modelPath))
                 {
-                    Console.WriteLine($"Modèle chargé : {modelPath}");
+                    Console.WriteLine($"Load trained model from {modelPath}");
                     agent.SetEpsilon(0.0);
-                    isTraining = false;
                 }
                 else
                 {
-                    Console.WriteLine($"Impossible de charger le modèle : {modelPath}");
+                    Console.WriteLine($"Unable to load model: {modelPath}");
                     return;
                 }
             }
 
+            bool isTraining = !options.DontLearn;
+            metrics.IsTraining = isTraining;
+            metrics.Epsilon = agent.epsilon;
 
+            if (options.Visual)
+            {
+                RunVisual(options, game, interpreter, agent, metrics, isTraining);
+            }
+            else
+            {
+                RunHeadless(options, game, interpreter, agent, metrics, isTraining);
+            }
 
-            while (!Raylib.WindowShouldClose())
+            if (!string.IsNullOrEmpty(options.SavePath))
+                agent.ExportQTable(options.SavePath);
+        }
+
+        private static void RunHeadless(RunOptions options, Game game, Interpreter interpreter, Agent agent, TrainingMetrics metrics, bool isTraining)
+        {
+            int currentDuration = 0;
+
+            while (metrics.Episode < options.Sessions)
+            {
+                int boardState = interpreter.GetState(game);
+                Direction action = agent.getAction(boardState);
+                GameStatus status = game.ManageGame(action);
+                double reward = interpreter.GetReward(status);
+                bool isDone = status == GameStatus.GameOver ||
+                              game.snake.Body.Count == 0 ||
+                              currentDuration + 1 >= MaxSessionSteps;
+                int nextState = isDone ? 0 : interpreter.GetState(game);
+
+                if (isTraining)
+                    agent.Update(boardState, action, reward, nextState, isDone);
+
+                currentDuration++;
+                metrics.CurrentLength = game.snake.Body.Count;
+                metrics.CurrentDuration = currentDuration;
+                metrics.MaxLength = Math.Max(metrics.MaxLength, metrics.CurrentLength);
+                metrics.MaxDuration = Math.Max(metrics.MaxDuration, currentDuration);
+
+                if (isDone)
+                {
+                    Console.WriteLine($"Game over, length = {metrics.CurrentLength}, duration = {currentDuration}");
+                    if (isTraining)
+                        agent.UpdateEpsilon();
+
+                    metrics.Episode++;
+                    metrics.Epsilon = agent.epsilon;
+                    game = new Game();
+                    currentDuration = 0;
+                }
+            }
+
+            Console.WriteLine($"Game over, max length = {metrics.MaxLength}, max duration = {metrics.MaxDuration}");
+            if (!string.IsNullOrEmpty(options.SavePath))
+                Console.WriteLine($"Save learning state in {options.SavePath}");
+        }
+
+        private static void RunVisual(RunOptions options, Game game, Interpreter interpreter, Agent agent, TrainingMetrics metrics, bool isTraining)
+        {
+            var window = new ManageWindow();
+            bool stepByStep = options.StepByStep;
+            float moveTimer = 0f;
+            float moveInterval = 0.001f;
+            int currentDuration = 0;
+
+            while (!Raylib.WindowShouldClose() && metrics.Episode < options.Sessions)
             {
                 // Bascule entre mode continu et mode pas à pas
                 if (Raylib.IsKeyPressed(KeyboardKey.Space))
@@ -65,18 +131,16 @@ namespace Learn2Slither
                         moveTimer = 0f;
                     }
                 }
-
                 bool isDone = false;
                 if (shouldStep)
                 {
                     int boardState = interpreter.GetState(game);
                     Direction action = agent.getAction(boardState);
-
                     GameStatus status = game.ManageGame(action);
                     double reward = interpreter.GetReward(status);
-                    isDone = (status == GameStatus.GameOver || game.snake.Body.Count == 0);
-
-                    // On évite GetState() si le serpent est mort ou vide : Update n'utilise pas nextState quand isDone == true
+                    isDone = status == GameStatus.GameOver ||
+                             game.snake.Body.Count == 0 ||
+                             currentDuration + 1 >= MaxSessionSteps;
                     int nextState = isDone ? 0 : interpreter.GetState(game);
 
                     if (isTraining)
@@ -88,6 +152,9 @@ namespace Learn2Slither
                     metrics.CurrentLength = game.snake.Body.Count;
                     if (metrics.CurrentLength > metrics.MaxLength)
                         metrics.MaxLength = metrics.CurrentLength;
+                    currentDuration++;
+                    metrics.CurrentDuration = currentDuration;
+                    metrics.MaxDuration = Math.Max(metrics.MaxDuration, currentDuration);
 
                     if (isDone)
                     {
@@ -97,6 +164,7 @@ namespace Learn2Slither
                         metrics.Epsilon = agent.epsilon;
                         metrics.Episode++;
                         game = new Game();
+                        currentDuration = 0;
                     }
                 }
 
@@ -107,10 +175,124 @@ namespace Learn2Slither
                 window.DrawMetrics(metrics);
 
                 Raylib.EndDrawing();
-
             }
-            agent.ExportQTable("models/qtable.json");
 
+            Raylib.CloseWindow();
+            Console.WriteLine($"Game over, max length = {metrics.MaxLength}, max duration = {metrics.MaxDuration}");
+            if (!string.IsNullOrEmpty(options.SavePath))
+                Console.WriteLine($"Save learning state in {options.SavePath}");
+        }
+
+        private sealed class RunOptions
+        {
+            public int Sessions { get; init; } = 1;
+            public string? SavePath { get; init; }
+            public string? LoadPath { get; init; }
+            public bool Visual { get; init; } = true;
+            public bool DontLearn { get; init; }
+            public bool StepByStep { get; init; }
+        }
+
+        private static bool TryParseArguments(string[] args, out RunOptions options, out string? error)
+        {
+            int sessions = 1;
+            string? savePath = null;
+            string? loadPath = null;
+            bool visual = true;
+            bool dontLearn = false;
+            bool stepByStep = false;
+            bool saveProvided = false;
+
+            for (int i = 0; i < args.Length; i++)
+            {
+                switch (args[i])
+                {
+                    case "-sessions":
+                        if (!TryReadValue(args, ref i, out string sessionsValue) ||
+                            !int.TryParse(sessionsValue, out sessions) ||
+                            sessions < 1)
+                        {
+                            options = null!;
+                            error = "Invalid value for -sessions: expected a positive integer.";
+                            return false;
+                        }
+                        break;
+                    case "-save":
+                        if (!TryReadValue(args, ref i, out savePath))
+                        {
+                            options = null!;
+                            error = "Missing value for -save.";
+                            return false;
+                        }
+                        saveProvided = true;
+                        break;
+                    case "-load":
+                        if (!TryReadValue(args, ref i, out loadPath))
+                        {
+                            options = null!;
+                            error = "Missing value for -load.";
+                            return false;
+                        }
+                        break;
+                    case "-visual":
+                        if (!TryReadValue(args, ref i, out string visualValue) ||
+                            (visualValue != "on" && visualValue != "off"))
+                        {
+                            options = null!;
+                            error = "Invalid value for -visual: use on or off.";
+                            return false;
+                        }
+                        visual = visualValue == "on";
+                        break;
+                    case "-dontlearn":
+                        dontLearn = true;
+                        break;
+                    case "-step-by-step":
+                        stepByStep = true;
+                        break;
+                    case "-h":
+                    case "--help":
+                        options = null!;
+                        error = null;
+                        return false;
+                    default:
+                        options = null!;
+                        error = $"Unknown option: {args[i]}";
+                        return false;
+                }
+            }
+
+            if (!saveProvided && !dontLearn)
+                savePath = "models/qtable.json";
+
+            options = new RunOptions
+            {
+                Sessions = sessions,
+                SavePath = savePath,
+                LoadPath = loadPath,
+                Visual = visual,
+                DontLearn = dontLearn,
+                StepByStep = stepByStep
+            };
+            error = null;
+            return true;
+        }
+
+        private static bool TryReadValue(string[] args, ref int index, out string value)
+        {
+            if (index + 1 >= args.Length)
+            {
+                value = string.Empty;
+                return false;
+            }
+
+            value = args[++index];
+            return true;
+        }
+
+        private static void PrintUsage()
+        {
+            Console.WriteLine("Usage: ./snake [-sessions <count>] [-save <path>] [-load <path>] [-visual <on|off>] [-dontlearn] [-step-by-step]");
         }
     }
 }

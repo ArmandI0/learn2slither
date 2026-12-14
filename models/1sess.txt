@@ -1,0 +1,33 @@
+{
+  "Context": {
+    "ExportDate": "2026-12-14 14:15:08",
+    "KnownStates": 2,
+    "Epsilon": 0.7992,
+    "Alpha": 0.1,
+    "Gamma": 0.95
+  },
+  "States": [
+    {
+      "Key": 35,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -5,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 135,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.01
+      }
+    }
+  ]
+}

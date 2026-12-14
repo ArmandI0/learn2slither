@@ -1,0 +1,891 @@
+{
+  "Context": {
+    "ExportDate": "2026-12-14 14:15:57",
+    "KnownStates": 80,
+    "Epsilon": 0.7238,
+    "Alpha": 0.1,
+    "Gamma": 0.95
+  },
+  "States": [
+    {
+      "Key": 1,
+      "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.079,
+        "Right": -0.071,
+        "Down": -0.078,
+        "Left": -23.428
+      }
+    },
+    {
+      "Key": 5,
+      "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": -0.084,
+        "Right": -0.085,
+        "Down": -26.085,
+        "Left": -0.087
+      }
+    },
+    {
+      "Key": 6,
+      "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.027,
+        "Right": -0.016,
+        "Down": -5,
+        "Left": -20.476
+      }
+    },
+    {
+      "Key": 7,
+      "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.029,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 9,
+      "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": -0.012,
+        "Right": -0.019,
+        "Down": -9.5,
+        "Left": -0.019
+      }
+    },
+    {
+      "Key": 11,
+      "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.014,
+        "Right": -0.01,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 21,
+      "Vision": "Up: Nothing | Right: Nothing | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 25,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.105,
+        "Right": -26.085,
+        "Down": -0.092,
+        "Left": -0.09
+      }
+    },
+    {
+      "Key": 26,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.027,
+        "Right": -9.5,
+        "Down": -0.019,
+        "Left": -17.195
+      }
+    },
+    {
+      "Key": 27,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.027,
+        "Right": -5,
+        "Down": -0.01,
+        "Left": -0.012
+      }
+    },
+    {
+      "Key": 29,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.01,
+        "Right": -9.5,
+        "Down": -0.01,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 30,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.057,
+        "Right": -13.55,
+        "Down": -13.55,
+        "Left": -0.038
+      }
+    },
+    {
+      "Key": 31,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 34,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -9.5,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 35,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.048,
+        "Right": -5,
+        "Down": -0.031,
+        "Left": -0.02
+      }
+    },
+    {
+      "Key": 36,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 37,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 40,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: RedApple | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": -5,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 45,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.019,
+        "Right": -5,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 51,
+      "Vision": "Up: Nothing | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": -0.019,
+        "Right": -0.019,
+        "Down": -0.019,
+        "Left": -9.5
+      }
+    },
+    {
+      "Key": 55,
+      "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.01,
+        "Down": -5,
+        "Left": -0.011
+      }
+    },
+    {
+      "Key": 59,
+      "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 96,
+      "Vision": "Up: Nothing | Right: RedApple | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.014,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 101,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 105,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": -0.01,
+        "Right": -0.01,
+        "Down": -5,
+        "Left": -0.042
+      }
+    },
+    {
+      "Key": 106,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 107,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 109,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 125,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -13.55,
+        "Right": -0.079,
+        "Down": -0.095,
+        "Left": -0.084
+      }
+    },
+    {
+      "Key": 126,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -5,
+        "Right": -0.01,
+        "Down": -0.019,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 127,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.012,
+        "Down": -0.019,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 129,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -5,
+        "Right": -0.035,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 130,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -5,
+        "Right": -0.035,
+        "Down": -13.55,
+        "Left": -0.035
+      }
+    },
+    {
+      "Key": 131,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.01,
+        "Down": -5,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 132,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 134,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 135,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -9.5,
+        "Right": 0,
+        "Down": -0.03,
+        "Left": -0.035
+      }
+    },
+    {
+      "Key": 139,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: GreenApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 140,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: RedApple | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.014
+      }
+    },
+    {
+      "Key": 145,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.03,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 146,
+      "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 1.984,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 150,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -9.5,
+        "Right": -5,
+        "Down": -0.02,
+        "Left": -0.022
+      }
+    },
+    {
+      "Key": 151,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 152,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -5,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 154,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 159,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 160,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": -5,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 170,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 175,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -5,
+        "Right": -0.021,
+        "Down": -0.027,
+        "Left": -0.027
+      }
+    },
+    {
+      "Key": 176,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 180,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.01,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 225,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.033
+      }
+    },
+    {
+      "Key": 226,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 227,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 229,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -5,
+        "Right": -0.01,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 230,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.011
+      }
+    },
+    {
+      "Key": 232,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -5,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 235,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 236,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 237,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 251,
+      "Vision": "Up: DangerAt2 | Right: Nothing | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.034,
+        "Down": -0.023,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 255,
+      "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": -0.01,
+        "Down": -5,
+        "Left": -0.02
+      }
+    },
+    {
+      "Key": 259,
+      "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": -5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 271,
+      "Vision": "Up: DangerAt2 | Right: Nothing | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.01,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 275,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": -0.01,
+        "Right": -9.5,
+        "Down": -0.026,
+        "Left": -0.02
+      }
+    },
+    {
+      "Key": 276,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": -5,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 277,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 279,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.015,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 280,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 297,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 2,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 301,
+      "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.01,
+        "Down": 0,
+        "Left": -9.5
+      }
+    },
+    {
+      "Key": 321,
+      "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 501,
+      "Vision": "Up: GreenApple | Right: Nothing | Down: Nothing | Left: DangerAt1",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": -0.015,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 505,
+      "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -9.5,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 525,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": -9.5,
+        "Down": -0.01,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 530,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -5,
+        "Left": -0.013
+      }
+    },
+    {
+      "Key": 535,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.01
+      }
+    },
+    {
+      "Key": 555,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": 0,
+        "Left": -0.012
+      }
+    },
+    {
+      "Key": 556,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 561,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0
+      }
+    }
+  ]
+}
