@@ -50,7 +50,7 @@ namespace Learn2Slither.src
             else if(map.GetCell(newPosition) == CellType.RedApple)
             {
                 snake.EatRedApple(newPosition);
-                status = GameStatus.EatGreenApple;
+                status = GameStatus.EatRedApple;
                 if (snake.Body.Count == 0)
                 {
                     return GameStatus.GameOver;

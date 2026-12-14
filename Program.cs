@@ -13,9 +13,9 @@ namespace Learn2Slither
             var agent = new Agent();
             var metrics = new TrainingMetrics();
 
-            bool stepByStep = false;    // Démarre en défilement continu
+            bool stepByStep = false;
             float moveTimer = 0f;
-            float moveInterval = 0.001f; // 10 coups/seconde en mode continu
+            float moveInterval = 0.001f;
 
             bool isTraining = true;
 
@@ -25,8 +25,8 @@ namespace Learn2Slither
                 if (agent.LoadQTable(modelPath))
                 {
                     Console.WriteLine($"Modèle chargé : {modelPath}");
-                    agent.SetEpsilon(0.0); // Exploitation pure
-                    isTraining = false;    // Ne modifie pas la Q-table chargée
+                    agent.SetEpsilon(0.0);
+                    isTraining = false;
                 }
                 else
                 {
