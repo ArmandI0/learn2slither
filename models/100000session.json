@@ -1,8 +1,8 @@
 {
   "Context": {
-    "ExportDate": "2026-12-14 11:35:57",
-    "KnownStates": 295,
-    "Epsilon": 0,
+    "ExportDate": "2026-12-14 14:51:57",
+    "KnownStates": 341,
+    "Epsilon": 0.01,
     "Alpha": 0.1,
     "Gamma": 0.95
   },
@@ -10,12 +10,12 @@
     {
       "Key": 0,
       "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -0.065,
-        "Right": 2.779,
-        "Down": -0.456,
-        "Left": -0.452
+        "Up": -5.201,
+        "Right": -0.279,
+        "Down": -2.697,
+        "Left": 0.013
       }
     },
     {
@@ -23,65 +23,65 @@
       "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 16.042,
-        "Right": 26.361,
-        "Down": 17.066,
+        "Up": 30.329,
+        "Right": 36.837,
+        "Down": 30.261,
         "Left": -50
       }
     },
     {
       "Key": 2,
       "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
         "Up": 0,
-        "Right": -0.012,
-        "Down": -0.01,
-        "Left": 1.557
+        "Right": -0.014,
+        "Down": 0.37,
+        "Left": 0
       }
     },
     {
       "Key": 3,
       "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: RedApple",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
         "Up": 0,
-        "Right": 0,
+        "Right": -0.031,
         "Down": 0,
-        "Left": -5
+        "Left": 0
       }
     },
     {
       "Key": 4,
       "Vision": "Up: Nothing | Right: Nothing | Down: Nothing | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0.204,
-        "Right": 0.436,
-        "Down": -0.015,
-        "Left": -0.01
+        "Up": 0,
+        "Right": -0.01,
+        "Down": 2.976,
+        "Left": 0
       }
     },
     {
       "Key": 5,
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 16.742,
-        "Right": 19.922,
+        "Up": 37.225,
+        "Right": 29.817,
         "Down": -50,
-        "Left": 15.492
+        "Left": 25.356
       }
     },
     {
       "Key": 6,
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 10.996,
-        "Right": 17.957,
-        "Down": -48.455,
-        "Left": -48.609
+        "Up": 36.202,
+        "Right": 24.845,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -89,21 +89,21 @@
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": 7.595,
-        "Right": 18.821,
-        "Down": -37.291,
-        "Left": 6.835
+        "Up": 24.833,
+        "Right": 36.102,
+        "Down": -50,
+        "Left": 21.144
       }
     },
     {
       "Key": 8,
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 10.637,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 23.518,
+        "Right": 36.105,
+        "Down": -48.283,
+        "Left": 18.53
       }
     },
     {
@@ -111,10 +111,10 @@
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 7.613,
-        "Right": 5.077,
-        "Down": -41.661,
-        "Left": 28.15
+        "Up": 31.251,
+        "Right": 30.741,
+        "Down": -50,
+        "Left": 47.887
       }
     },
     {
@@ -122,54 +122,65 @@
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt2 | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -0.01,
-        "Right": 0.258,
-        "Down": 8.683,
-        "Left": 0.154
+        "Up": 0,
+        "Right": 0,
+        "Down": 26.307,
+        "Left": -0.019
       }
     },
     {
       "Key": 11,
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 18.366,
-        "Right": 5.025,
-        "Down": 5.353,
-        "Left": -37.291
+        "Up": 27.042,
+        "Right": 37.583,
+        "Down": 25.592,
+        "Left": -50
       }
     },
     {
       "Key": 12,
       "Vision": "Up: Nothing | Right: Nothing | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
         "Up": 0,
         "Right": 0,
-        "Down": 0.718,
+        "Down": 0,
+        "Left": 10.891
+      }
+    },
+    {
+      "Key": 15,
+      "Vision": "Up: Nothing | Right: Nothing | Down: RedApple | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
+        "Right": -0.033,
+        "Down": 0,
         "Left": 0
       }
     },
     {
       "Key": 16,
       "Vision": "Up: Nothing | Right: Nothing | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0.625,
-        "Right": 4.49,
-        "Down": 33.649,
-        "Left": -9.5
+        "Up": 23.513,
+        "Right": 33.717,
+        "Down": 17.744,
+        "Left": -47.645
       }
     },
     {
       "Key": 20,
       "Vision": "Up: Nothing | Right: Nothing | Down: GreenApple | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 1.868,
+        "Up": -0.01,
+        "Right": 0,
         "Down": 0,
-        "Left": -0.035
+        "Left": 0.245
       }
     },
     {
@@ -177,54 +188,65 @@
       "Vision": "Up: Nothing | Right: Nothing | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 9.844,
-        "Right": 9.223,
-        "Down": 32.164,
-        "Left": -47.645
+        "Up": 32.098,
+        "Right": 34.557,
+        "Down": 47.401,
+        "Left": -50
+      }
+    },
+    {
+      "Key": 22,
+      "Vision": "Up: Nothing | Right: Nothing | Down: GreenApple | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.01,
+        "Right": -0.034,
+        "Down": -0.01,
+        "Left": 0
       }
     },
     {
       "Key": 25,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 14.577,
+        "Up": 34.374,
         "Right": -50,
-        "Down": 15.776,
-        "Left": 15.603
+        "Down": 25.696,
+        "Left": 24.805
       }
     },
     {
       "Key": 26,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 16.65,
-        "Right": -43.246,
-        "Down": 8.46,
-        "Left": -45.076
+        "Up": 19.09,
+        "Right": -50,
+        "Down": 26.532,
+        "Left": -50
       }
     },
     {
       "Key": 27,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 5.597,
-        "Right": -46.411,
-        "Down": 15.888,
-        "Left": 5.177
+        "Up": 25.509,
+        "Right": -50,
+        "Down": 24.711,
+        "Left": 30.967
       }
     },
     {
       "Key": 28,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0.765,
-        "Right": 0,
-        "Down": 2.079,
-        "Left": 33.57
+        "Up": 24.689,
+        "Right": -48.609,
+        "Down": 33.147,
+        "Left": 17.698
       }
     },
     {
@@ -232,21 +254,21 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 15.921,
-        "Right": -49.607,
-        "Down": 14.466,
-        "Left": 25.647
+        "Up": 32.915,
+        "Right": -50,
+        "Down": 34.153,
+        "Left": 49.101
       }
     },
     {
       "Key": 30,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 15.889,
-        "Right": -48.748,
-        "Down": -49.564,
-        "Left": 17.822
+        "Up": 33.638,
+        "Right": -50,
+        "Down": -50,
+        "Left": 24.309
       }
     },
     {
@@ -254,10 +276,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 17.977,
-        "Right": -23.428,
-        "Down": -17.195,
-        "Left": -23.428
+        "Up": 15.391,
+        "Right": -50,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -265,10 +287,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Up",
       "QValues": {
-        "Up": 17.07,
-        "Right": -17.195,
-        "Down": -13.55,
-        "Left": 2.727
+        "Up": 24.779,
+        "Right": -50,
+        "Down": -50,
+        "Left": 18.333
       }
     },
     {
@@ -276,10 +298,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: RedApple",
       "BestMove": "Up",
       "QValues": {
-        "Up": 9.782,
-        "Right": -5,
-        "Down": -5,
-        "Left": 0
+        "Up": 30.597,
+        "Right": -45.076,
+        "Down": -44.529,
+        "Left": 14.399
       }
     },
     {
@@ -287,10 +309,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 4.144,
-        "Right": -35.879,
-        "Down": -34.309,
-        "Left": 26.232
+        "Up": 29.563,
+        "Right": -50,
+        "Down": -50,
+        "Left": 45.95
       }
     },
     {
@@ -298,10 +320,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 18.958,
-        "Right": -28.477,
-        "Down": 3.7,
-        "Left": 3.705
+        "Up": 33.065,
+        "Right": -50,
+        "Down": 23.829,
+        "Left": 22.156
       }
     },
     {
@@ -309,32 +331,32 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 15.91,
-        "Right": -9.5,
-        "Down": -0.041,
-        "Left": -20.476
+        "Up": 28.876,
+        "Right": -49.999,
+        "Down": -0.85,
+        "Left": -49.999
       }
     },
     {
       "Key": 37,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 7.742,
-        "Right": 0,
-        "Down": 0.342,
-        "Left": 0.608
+        "Up": 21.818,
+        "Right": -49.987,
+        "Down": 20.499,
+        "Left": 28.801
       }
     },
     {
       "Key": 38,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -0.014,
-        "Left": 9.069
+        "Up": 30.32,
+        "Right": -30.629,
+        "Down": 23.66,
+        "Left": 11.636
       }
     },
     {
@@ -342,43 +364,54 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: DangerAt2 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0.567,
-        "Right": -13.55,
-        "Down": 0.178,
-        "Left": 24.212
+        "Up": 30.66,
+        "Right": -50,
+        "Down": 26.595,
+        "Left": 49.536
       }
     },
     {
       "Key": 40,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: RedApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 1.568,
-        "Right": -13.55,
-        "Down": 28.471,
-        "Left": 0
+        "Up": 26.928,
+        "Right": -48.283,
+        "Down": 16.118,
+        "Left": 32.58
+      }
+    },
+    {
+      "Key": 41,
+      "Vision": "Up: Nothing | Right: DangerAt1 | Down: RedApple | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 28.708,
+        "Right": -39.705,
+        "Down": -0.102,
+        "Left": -20.476
       }
     },
     {
       "Key": 42,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: RedApple | Left: DangerAt2",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": -0.005,
-        "Right": -5,
-        "Down": 5.608,
-        "Left": -0.017
+        "Up": 30.204,
+        "Right": -35.879,
+        "Down": 9.443,
+        "Left": 17.568
       }
     },
     {
       "Key": 44,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: RedApple | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 4.974,
-        "Right": -9.5,
-        "Down": 0,
-        "Left": 0
+        "Up": 20.636,
+        "Right": -42.495,
+        "Down": 14.755,
+        "Left": 46.593
       }
     },
     {
@@ -386,10 +419,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": 5.237,
-        "Right": -40.735,
-        "Down": 26.751,
-        "Left": 11.509
+        "Up": 30.085,
+        "Right": -50,
+        "Down": 45.779,
+        "Left": 32.445
       }
     },
     {
@@ -397,10 +430,10 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 1.151,
-        "Right": -9.5,
-        "Down": 16.629,
-        "Left": -17.195
+        "Up": 27.536,
+        "Right": -49.99,
+        "Down": 45.569,
+        "Left": -49.995
       }
     },
     {
@@ -408,32 +441,32 @@
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": 1.071,
-        "Right": -5,
-        "Down": 14.77,
-        "Left": 1.025
+        "Up": 22.461,
+        "Right": -49.607,
+        "Down": 46.133,
+        "Left": 29.82
       }
     },
     {
       "Key": 48,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: RedApple",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 2.613,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 4.893,
+        "Right": -5,
+        "Down": 45.454,
+        "Left": 10.501
       }
     },
     {
       "Key": 49,
       "Vision": "Up: Nothing | Right: DangerAt1 | Down: GreenApple | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 16.128,
-        "Right": -5,
-        "Down": 0.548,
-        "Left": -0.01
+        "Up": 28.472,
+        "Right": -49.9,
+        "Down": 43.438,
+        "Left": 45.017
       }
     },
     {
@@ -441,32 +474,21 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: Nothing | Left: Nothing",
       "BestMove": "Right",
       "QValues": {
-        "Up": 1.407,
-        "Right": 14.488,
-        "Down": 1.171,
-        "Left": 0.056
+        "Up": 0,
+        "Right": 8.21,
+        "Down": 0.636,
+        "Left": 0
       }
     },
     {
       "Key": 51,
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 20.016,
-        "Right": 9.164,
-        "Down": 13.062,
-        "Left": -49.515
-      }
-    },
-    {
-      "Key": 54,
-      "Vision": "Up: Nothing | Right: DangerAt2 | Down: Nothing | Left: GreenApple",
-      "BestMove": "Up",
-      "QValues": {
-        "Up": 8.035,
-        "Right": 1.831,
-        "Down": 0,
-        "Left": 3.971
+        "Up": 26.236,
+        "Right": 32.114,
+        "Down": 24.162,
+        "Left": -50
       }
     },
     {
@@ -474,10 +496,10 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 13.549,
-        "Right": 8.748,
-        "Down": -49.088,
-        "Left": 19.587
+        "Up": 25.132,
+        "Right": 21.01,
+        "Down": -50,
+        "Left": 32.632
       }
     },
     {
@@ -485,21 +507,21 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 18.055,
-        "Right": 5.172,
-        "Down": -37.291,
-        "Left": -38.562
+        "Up": 26.328,
+        "Right": 9.969,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
       "Key": 57,
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 1.639,
-        "Right": 2.225,
-        "Down": -5,
-        "Left": 12.738
+        "Up": 14.028,
+        "Right": 22.662,
+        "Down": -49.9,
+        "Left": 20.175
       }
     },
     {
@@ -507,10 +529,10 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: RedApple",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0.532,
-        "Down": 0,
-        "Left": 0
+        "Up": 13.448,
+        "Right": 26.288,
+        "Down": -20.476,
+        "Left": 13.076
       }
     },
     {
@@ -518,21 +540,10 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 3.869,
-        "Right": 2.086,
-        "Down": -30.629,
-        "Left": 26.021
-      }
-    },
-    {
-      "Key": 60,
-      "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt2 | Left: Nothing",
-      "BestMove": "Down",
-      "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0.652,
-        "Left": 0
+        "Up": 26.787,
+        "Right": 26.255,
+        "Down": -49.714,
+        "Left": 46.418
       }
     },
     {
@@ -540,10 +551,10 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 11.123,
-        "Right": -0.021,
-        "Down": 1.7,
-        "Left": -20.476
+        "Up": 28.894,
+        "Right": 19.983,
+        "Down": 16.919,
+        "Left": -49.877
       }
     },
     {
@@ -551,21 +562,10 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: RedApple | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 3.561,
-        "Right": 0,
-        "Down": 0,
-        "Left": -9.5
-      }
-    },
-    {
-      "Key": 70,
-      "Vision": "Up: Nothing | Right: DangerAt2 | Down: GreenApple | Left: Nothing",
-      "BestMove": "Right",
-      "QValues": {
-        "Up": 0,
-        "Right": 1.391,
-        "Down": 0,
-        "Left": 0
+        "Up": 28.29,
+        "Right": 10.99,
+        "Down": 5.591,
+        "Left": -28.477
       }
     },
     {
@@ -573,86 +573,86 @@
       "Vision": "Up: Nothing | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 2.901,
-        "Right": 0.902,
-        "Down": 24.384,
-        "Left": -13.55
+        "Up": 22.486,
+        "Right": 27.994,
+        "Down": 45.964,
+        "Left": -49.714
       }
     },
     {
       "Key": 76,
       "Vision": "Up: Nothing | Right: RedApple | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 2.904,
-        "Right": 41.962,
-        "Down": 2.689,
-        "Left": -13.55
+        "Up": 21.924,
+        "Right": 23.921,
+        "Down": 32.417,
+        "Left": -49.812
       }
     },
     {
       "Key": 80,
       "Vision": "Up: Nothing | Right: RedApple | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0.037,
-        "Right": 32.897,
-        "Down": -9.5,
-        "Left": 1.942
+        "Up": 29.26,
+        "Right": 10.388,
+        "Down": -47.645,
+        "Left": 33.558
       }
     },
     {
       "Key": 81,
       "Vision": "Up: Nothing | Right: RedApple | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 17.125,
-        "Down": -5,
-        "Left": -5
+        "Up": 32.953,
+        "Right": 19.678,
+        "Down": -46.012,
+        "Left": -47.88
       }
     },
     {
       "Key": 82,
       "Vision": "Up: Nothing | Right: RedApple | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 4.927,
-        "Down": 0,
-        "Left": 0
+        "Up": 30.805,
+        "Right": 13.566,
+        "Down": -32.566,
+        "Left": 17.999
       }
     },
     {
       "Key": 84,
       "Vision": "Up: Nothing | Right: RedApple | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 2.384,
-        "Down": -9.5,
-        "Left": 0
+        "Up": 12.333,
+        "Right": 5.181,
+        "Down": -13.55,
+        "Left": 48.382
       }
     },
     {
       "Key": 86,
       "Vision": "Up: Nothing | Right: RedApple | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 11.924,
-        "Down": 0,
-        "Left": 0
+        "Up": 32.109,
+        "Right": 10.825,
+        "Down": 8.346,
+        "Left": -9.5
       }
     },
     {
       "Key": 96,
       "Vision": "Up: Nothing | Right: RedApple | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 9.922,
-        "Right": 0,
-        "Down": 0,
+        "Up": 2.528,
+        "Right": 6.188,
+        "Down": 47.263,
         "Left": -5
       }
     },
@@ -661,10 +661,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: Nothing | Left: Nothing",
       "BestMove": "Right",
       "QValues": {
-        "Up": -0.01,
-        "Right": 0,
-        "Down": -0.01,
-        "Left": -0.01
+        "Up": 0,
+        "Right": 8.516,
+        "Down": 0,
+        "Left": 0
       }
     },
     {
@@ -672,10 +672,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: Nothing | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 12.082,
-        "Right": 34.722,
-        "Down": 11.864,
-        "Left": -49.179
+        "Up": 30.507,
+        "Right": 48.643,
+        "Down": 32.288,
+        "Left": -50
       }
     },
     {
@@ -683,10 +683,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: Nothing | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": -0.01,
+        "Up": 0,
         "Right": 0,
-        "Down": -0.01,
-        "Left": 0
+        "Down": 0,
+        "Left": 10.513
       }
     },
     {
@@ -694,10 +694,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Right",
       "QValues": {
-        "Up": 4.809,
-        "Right": 32.006,
-        "Down": -39.705,
-        "Left": 4.561
+        "Up": 30.651,
+        "Right": 44.451,
+        "Down": -50,
+        "Left": 27.839
       }
     },
     {
@@ -705,10 +705,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 4.51,
-        "Right": 32.769,
-        "Down": -20.476,
-        "Left": -20.476
+        "Up": 27.514,
+        "Right": 45.246,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -716,10 +716,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": 3.211,
-        "Right": 19.238,
-        "Down": -23.428,
-        "Left": 1.289
+        "Up": 26.259,
+        "Right": 44.615,
+        "Down": -49.848,
+        "Left": 25.439
       }
     },
     {
@@ -727,10 +727,10 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: RedApple",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 3.202,
-        "Down": 0,
-        "Left": 0
+        "Up": 12.062,
+        "Right": 46.256,
+        "Down": -20.476,
+        "Left": 3.746
       }
     },
     {
@@ -738,8 +738,19 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Right",
       "QValues": {
-        "Up": 1.64,
-        "Right": 14.689,
+        "Up": 7.365,
+        "Right": 47.507,
+        "Down": -9.5,
+        "Left": 29.819
+      }
+    },
+    {
+      "Key": 110,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 2.532,
+        "Right": -0.01,
         "Down": 0,
         "Left": 0
       }
@@ -747,12 +758,12 @@
     {
       "Key": 111,
       "Vision": "Up: Nothing | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 14.047,
-        "Right": 0.259,
-        "Down": 0.468,
-        "Left": -20.476
+        "Up": 26.464,
+        "Right": 46.232,
+        "Down": 24.574,
+        "Left": -50
       }
     },
     {
@@ -760,9 +771,20 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: RedApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 12.157,
-        "Down": 0,
+        "Up": 26.828,
+        "Right": 46.979,
+        "Down": 16.731,
+        "Left": -43.921
+      }
+    },
+    {
+      "Key": 120,
+      "Vision": "Up: Nothing | Right: GreenApple | Down: GreenApple | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": 0.001,
         "Left": 0
       }
     },
@@ -771,32 +793,32 @@
       "Vision": "Up: Nothing | Right: GreenApple | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 1.092,
-        "Right": 29.112,
-        "Down": 0,
-        "Left": -9.5
+        "Up": 28.749,
+        "Right": 48.694,
+        "Down": 42.175,
+        "Left": -49.848
       }
     },
     {
       "Key": 125,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: Nothing",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -49.999,
-        "Right": 15.829,
-        "Down": 14.12,
-        "Left": 18.711
+        "Up": -50,
+        "Right": 27.554,
+        "Down": 38.045,
+        "Left": 25.373
       }
     },
     {
       "Key": 126,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -48.092,
-        "Right": 19.176,
-        "Down": 11.522,
-        "Left": -48.986
+        "Up": -50,
+        "Right": 24.594,
+        "Down": 34.956,
+        "Left": -50
       }
     },
     {
@@ -804,21 +826,21 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": -44.529,
-        "Right": 18.418,
-        "Down": 7.113,
-        "Left": 7.897
+        "Up": -50,
+        "Right": 32.862,
+        "Down": 23.47,
+        "Left": 24.386
       }
     },
     {
       "Key": 128,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 1.48,
-        "Down": 0,
-        "Left": 21.632
+        "Up": -44.529,
+        "Right": 27.595,
+        "Down": 35.314,
+        "Left": 17.053
       }
     },
     {
@@ -826,10 +848,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: Nothing | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -26.085,
-        "Right": 4.417,
-        "Down": 6.936,
-        "Left": 28.447
+        "Up": -50,
+        "Right": 29.448,
+        "Down": 33.443,
+        "Left": 46.151
       }
     },
     {
@@ -837,10 +859,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": -49.088,
-        "Right": 11.131,
-        "Down": -49.607,
-        "Left": 15.71
+        "Up": -50,
+        "Right": 21.463,
+        "Down": -50,
+        "Left": 27.497
       }
     },
     {
@@ -848,10 +870,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -9.5,
-        "Right": 17.6,
-        "Down": -17.195,
-        "Left": -13.55
+        "Up": -50,
+        "Right": 20.11,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -859,21 +881,21 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": -20.476,
-        "Right": 14.604,
-        "Down": -13.55,
-        "Left": 1.279
+        "Up": -49.998,
+        "Right": 26.037,
+        "Down": -49.997,
+        "Left": 9.462
       }
     },
     {
       "Key": 133,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": -0.01,
-        "Down": -9.5,
-        "Left": 23.109
+        "Up": -30.629,
+        "Right": 28.211,
+        "Down": -23.428,
+        "Left": 10.042
       }
     },
     {
@@ -881,10 +903,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -26.085,
-        "Right": 3.421,
-        "Down": -23.428,
-        "Left": 26.221
+        "Up": -49.998,
+        "Right": 23.168,
+        "Down": -49.994,
+        "Left": 47.234
       }
     },
     {
@@ -892,10 +914,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -37.291,
-        "Right": 8.298,
-        "Down": 16.354,
-        "Left": 5.588
+        "Up": -50,
+        "Right": 22.456,
+        "Down": 34.239,
+        "Left": 23.055
       }
     },
     {
@@ -903,54 +925,54 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -9.5,
-        "Right": 0.481,
-        "Down": 13.048,
-        "Left": -9.5
+        "Up": -50,
+        "Right": 17.251,
+        "Down": 26.457,
+        "Left": -50
       }
     },
     {
       "Key": 137,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -9.5,
-        "Right": -0.02,
-        "Down": 9.427,
-        "Left": 0.537
+        "Up": -49.941,
+        "Right": 31.819,
+        "Down": 17.824,
+        "Left": 17.026
       }
     },
     {
       "Key": 138,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 12.345
+        "Up": -20.476,
+        "Right": 28.264,
+        "Down": 3.365,
+        "Left": 1.572
       }
     },
     {
       "Key": 139,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: DangerAt2 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -9.5,
-        "Right": 9.761,
-        "Down": 2.282,
-        "Left": 1.924
+        "Up": -49.564,
+        "Right": 27.137,
+        "Down": 25.608,
+        "Left": 44.51
       }
     },
     {
       "Key": 140,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: RedApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 1.683,
-        "Down": 35.103,
-        "Left": 3.085
+        "Up": -48.609,
+        "Right": 31.999,
+        "Down": 22.218,
+        "Left": 21.529
       }
     },
     {
@@ -958,32 +980,32 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: RedApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -13.55,
-        "Right": 4.865,
-        "Down": 0,
-        "Left": -5
+        "Up": -43.246,
+        "Right": 32.306,
+        "Down": 18.065,
+        "Left": -48.283
       }
     },
     {
       "Key": 142,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: RedApple | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 3.264
+        "Up": -30.629,
+        "Right": 12.511,
+        "Down": 26.332,
+        "Left": 15.897
       }
     },
     {
       "Key": 144,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: RedApple | Left: GreenApple",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": -9.5,
+        "Right": 5.435,
+        "Down": 4.495,
+        "Left": 45.954
       }
     },
     {
@@ -991,10 +1013,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -49.995,
-        "Right": 17.442,
-        "Down": 31.918,
-        "Left": 15.296
+        "Up": -50,
+        "Right": 32.98,
+        "Down": 49.07,
+        "Left": 30.676
       }
     },
     {
@@ -1002,32 +1024,32 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -28.477,
-        "Right": 6.466,
-        "Down": 32.066,
-        "Left": -20.476
+        "Up": -50,
+        "Right": 30.558,
+        "Down": 46.423,
+        "Left": -50
       }
     },
     {
       "Key": 147,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: DangerAt2",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -28.477,
-        "Right": 18.833,
-        "Down": 7.967,
-        "Left": 2.113
+        "Up": -50,
+        "Right": 31.104,
+        "Down": 48.493,
+        "Left": 24.129
       }
     },
     {
       "Key": 148,
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: RedApple",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -9.5,
-        "Right": 15.125,
-        "Down": 1.66,
-        "Left": 0
+        "Up": -41.661,
+        "Right": 21.105,
+        "Down": 46.673,
+        "Left": 15.539
       }
     },
     {
@@ -1035,10 +1057,10 @@
       "Vision": "Up: DangerAt1 | Right: Nothing | Down: GreenApple | Left: GreenApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": -13.55,
-        "Right": 5.147,
-        "Down": 32.81,
-        "Left": 5.931
+        "Up": -49.889,
+        "Right": 29.2,
+        "Down": 48.684,
+        "Left": 39.661
       }
     },
     {
@@ -1046,10 +1068,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -49.812,
-        "Right": -49.848,
-        "Down": 19.372,
-        "Left": 14.89
+        "Up": -50,
+        "Right": -50,
+        "Down": 33.129,
+        "Left": 26.257
       }
     },
     {
@@ -1057,10 +1079,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -17.195,
-        "Right": -30.629,
-        "Down": 15.497,
-        "Left": -17.195
+        "Up": -50,
+        "Right": -50,
+        "Down": 15.959,
+        "Left": -50
       }
     },
     {
@@ -1068,10 +1090,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": -17.195,
-        "Right": -30.629,
-        "Down": 16.006,
-        "Left": 5.017
+        "Up": -50,
+        "Right": -50,
+        "Down": 26.108,
+        "Left": 15.694
       }
     },
     {
@@ -1079,10 +1101,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: RedApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 10.734,
-        "Left": 3.451
+        "Up": -46.012,
+        "Right": -46.012,
+        "Down": 32.952,
+        "Left": 19.091
       }
     },
     {
@@ -1090,10 +1112,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -26.085,
-        "Right": -17.195,
-        "Down": 8.213,
-        "Left": 26.727
+        "Up": -50,
+        "Right": -50,
+        "Down": 29.671,
+        "Left": 47.687
       }
     },
     {
@@ -1101,21 +1123,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": -28.477,
-        "Down": -26.085,
-        "Left": 16.436
+        "Up": -50,
+        "Right": -50,
+        "Down": -50,
+        "Left": 17.089
       }
     },
     {
       "Key": 156,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Egalite",
       "QValues": {
-        "Up": -13.55,
-        "Right": -13.55,
-        "Down": -9.5,
-        "Left": -13.55
+        "Up": -50,
+        "Right": -50,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -1123,10 +1145,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 5.878
+        "Up": -49.952,
+        "Right": -49.919,
+        "Down": -49.947,
+        "Left": -36.417
+      }
+    },
+    {
+      "Key": 158,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: RedApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -34.309,
+        "Right": -34.309,
+        "Down": -30.629,
+        "Left": 0.808
       }
     },
     {
@@ -1134,43 +1167,54 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": -5,
-        "Down": -5,
-        "Left": 10.541
+        "Up": -49.607,
+        "Right": -49.863,
+        "Down": -49.647,
+        "Left": 36.937
       }
     },
     {
       "Key": 160,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -20.476,
-        "Right": -9.5,
-        "Down": 15.295,
-        "Left": 2.551
+        "Up": -50,
+        "Right": -50,
+        "Down": 17.732,
+        "Left": 29.64
       }
     },
     {
       "Key": 161,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": -5,
-        "Down": -0.913,
-        "Left": 0
+        "Up": -49.965,
+        "Right": -49.919,
+        "Down": -15.87,
+        "Left": -49.941
       }
     },
     {
       "Key": 162,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -47.645,
+        "Right": -48.092,
+        "Down": -2.297,
+        "Left": 8.246
+      }
+    },
+    {
+      "Key": 163,
+      "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: RedApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0.823,
-        "Left": 0
+        "Up": -5,
+        "Right": -28.477,
+        "Down": 27.445,
+        "Left": -1.199
       }
     },
     {
@@ -1178,21 +1222,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: DangerAt2 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": -5,
-        "Down": 0,
-        "Left": 11.192
+        "Up": -49.965,
+        "Right": -49.564,
+        "Down": 26.593,
+        "Left": 38.051
       }
     },
     {
       "Key": 165,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: RedApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -9.5,
-        "Right": 0,
-        "Down": 24.039,
-        "Left": 1.606
+        "Up": -43.921,
+        "Right": -46.012,
+        "Down": 11.201,
+        "Left": 25.077
       }
     },
     {
@@ -1200,32 +1244,32 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: RedApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": -5,
-        "Down": 9.469,
-        "Left": 0
+        "Up": -32.566,
+        "Right": -37.291,
+        "Down": 5.35,
+        "Left": -32.566
       }
     },
     {
       "Key": 167,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: RedApple | Left: DangerAt2",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": -0.012
+        "Up": -17.195,
+        "Right": -26.085,
+        "Down": 3.035,
+        "Left": 16.79
       }
     },
     {
       "Key": 169,
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: RedApple | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 0
+        "Up": -9.5,
+        "Right": -30.629,
+        "Down": 10.379,
+        "Left": 44.572
       }
     },
     {
@@ -1233,10 +1277,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -39.705,
-        "Right": -37.291,
-        "Down": 30.233,
-        "Left": 10.177
+        "Up": -50,
+        "Right": -50,
+        "Down": 44.921,
+        "Left": 29.305
       }
     },
     {
@@ -1244,10 +1288,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 14.692,
-        "Left": -9.5
+        "Up": -49.401,
+        "Right": -49.461,
+        "Down": 36.538,
+        "Left": -49.515
       }
     },
     {
@@ -1255,10 +1299,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": -13.55,
-        "Right": -9.5,
-        "Down": 13.843,
-        "Left": 1.352
+        "Up": -49.975,
+        "Right": -49.9,
+        "Down": 43.393,
+        "Left": 24.563
       }
     },
     {
@@ -1266,10 +1310,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: RedApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 12.467,
-        "Left": 0
+        "Up": -13.55,
+        "Right": -28.477,
+        "Down": 44.574,
+        "Left": 5.694
       }
     },
     {
@@ -1277,21 +1321,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt1 | Down: GreenApple | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 24.398
+        "Up": -48.609,
+        "Right": -48.986,
+        "Down": 37.512,
+        "Left": 45.729
       }
     },
     {
       "Key": 175,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: Nothing",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -43.246,
-        "Right": 6.657,
-        "Down": 5.315,
-        "Left": 16.914
+        "Up": -50,
+        "Right": 23.051,
+        "Down": 34.387,
+        "Left": 26.551
       }
     },
     {
@@ -1299,10 +1343,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -9.5,
-        "Right": -0.005,
-        "Down": 15.327,
-        "Left": -23.428
+        "Up": -50,
+        "Right": 10.964,
+        "Down": 25.519,
+        "Left": -50
       }
     },
     {
@@ -1310,10 +1354,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0.88,
-        "Down": 5.171,
-        "Left": 1.464
+        "Up": -49.9,
+        "Right": 19.733,
+        "Down": 28.733,
+        "Left": 18.668
       }
     },
     {
@@ -1321,10 +1365,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: RedApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": -34.309,
+        "Right": 9.577,
+        "Down": 33.459,
+        "Left": 8.683
       }
     },
     {
@@ -1332,10 +1376,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: Nothing | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -9.5,
-        "Right": 0.945,
-        "Down": 1.473,
-        "Left": 23.793
+        "Up": -49.848,
+        "Right": 24.352,
+        "Down": 32.012,
+        "Left": 45.697
       }
     },
     {
@@ -1343,10 +1387,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": -28.477,
-        "Right": 1.548,
-        "Down": -13.55,
-        "Left": 17.181
+        "Up": -49.977,
+        "Right": 10.375,
+        "Down": -49.987,
+        "Left": 29.622
       }
     },
     {
@@ -1354,32 +1398,32 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0.678,
-        "Down": 0,
-        "Left": 0
+        "Up": -49.877,
+        "Right": -22.995,
+        "Down": -49.877,
+        "Left": -49.975
       }
     },
     {
       "Key": 182,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -5,
-        "Left": 0
+        "Up": -45.076,
+        "Right": -32.377,
+        "Down": -37.291,
+        "Left": -12.883
       }
     },
     {
       "Key": 183,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -5,
-        "Left": 0
+        "Up": -17.195,
+        "Right": 3.313,
+        "Down": -20.476,
+        "Left": -14.454
       }
     },
     {
@@ -1387,10 +1431,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": 0.155,
-        "Down": -9.5,
-        "Left": 13.409
+        "Up": -42.495,
+        "Right": 11.9,
+        "Down": -41.661,
+        "Left": 43.899
       }
     },
     {
@@ -1398,10 +1442,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt2 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": -9.5,
-        "Right": 0.022,
-        "Down": 0.049,
-        "Left": 11.123
+        "Up": -49.927,
+        "Right": 12.947,
+        "Down": 19.979,
+        "Left": 29.264
       }
     },
     {
@@ -1409,21 +1453,32 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": -0.004,
-        "Down": 2.327,
-        "Left": 0
+        "Up": -48.092,
+        "Right": -17.346,
+        "Down": 5.907,
+        "Left": -48.748
+      }
+    },
+    {
+      "Key": 187,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt2",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -17.195,
+        "Right": -10.752,
+        "Down": 3.919,
+        "Left": -4.242
       }
     },
     {
       "Key": 188,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt2 | Left: RedApple",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0.005,
-        "Down": 0,
-        "Left": 0
+        "Up": -9.5,
+        "Right": 1.975,
+        "Down": 29.985,
+        "Left": 1.078
       }
     },
     {
@@ -1431,21 +1486,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: DangerAt2 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 5.406
+        "Up": -26.085,
+        "Right": 16.365,
+        "Down": 20.298,
+        "Left": 41.098
       }
     },
     {
       "Key": 190,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: RedApple | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 2.863,
-        "Down": 0,
-        "Left": 0
+        "Up": -23.428,
+        "Right": 8.861,
+        "Down": 11.807,
+        "Left": 30.121
       }
     },
     {
@@ -1453,10 +1508,32 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: RedApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
+        "Up": -17.195,
+        "Right": 24.161,
+        "Down": 1.943,
+        "Left": -13.55
+      }
+    },
+    {
+      "Key": 192,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: RedApple | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
         "Up": 0,
-        "Right": 2.675,
+        "Right": 27.857,
         "Down": 0,
         "Left": 0
+      }
+    },
+    {
+      "Key": 194,
+      "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: RedApple | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -17.195,
+        "Right": 4.384,
+        "Down": 0,
+        "Left": 42.317
       }
     },
     {
@@ -1464,10 +1541,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": -32.566,
-        "Right": 5.554,
-        "Down": 29.208,
-        "Left": 5.341
+        "Up": -50,
+        "Right": 28.254,
+        "Down": 47.531,
+        "Left": 30.798
       }
     },
     {
@@ -1475,10 +1552,10 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": -0.014,
-        "Down": 13.46,
-        "Left": -5
+        "Up": -49.848,
+        "Right": 25.873,
+        "Down": 38.662,
+        "Left": -49.768
       }
     },
     {
@@ -1486,21 +1563,21 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 1.451,
-        "Down": 7.277,
-        "Left": 1.06
+        "Up": -44.529,
+        "Right": 23.823,
+        "Down": 42.394,
+        "Left": 19.47
       }
     },
     {
       "Key": 198,
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: GreenApple | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 2.455
+        "Up": -28.477,
+        "Right": 28.994,
+        "Down": 10.727,
+        "Left": 8.406
       }
     },
     {
@@ -1508,65 +1585,65 @@
       "Vision": "Up: DangerAt1 | Right: DangerAt2 | Down: GreenApple | Left: GreenApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": 2.5,
-        "Down": 19.829,
-        "Left": 0
+        "Up": -38.562,
+        "Right": 20.633,
+        "Down": 47.357,
+        "Left": 25.172
       }
     },
     {
       "Key": 200,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: Nothing | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": 11.812,
-        "Down": -0.018,
-        "Left": 0
+        "Up": -49.088,
+        "Right": 14.233,
+        "Down": 34.376,
+        "Left": 24.588
       }
     },
     {
       "Key": 201,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -5,
-        "Right": 20.731,
-        "Down": 0,
-        "Left": -5
+        "Up": -47.093,
+        "Right": 22.357,
+        "Down": 29.892,
+        "Left": -46.411
       }
     },
     {
       "Key": 202,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: Nothing | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -0.008,
-        "Left": 0.434
+        "Up": -28.477,
+        "Right": 16.494,
+        "Down": 29.701,
+        "Left": 12.939
       }
     },
     {
       "Key": 204,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: Nothing | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -5,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": -26.085,
+        "Right": 7.646,
+        "Down": 20.34,
+        "Left": 46.141
       }
     },
     {
       "Key": 205,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 18.444,
-        "Down": -5,
-        "Left": 0
+        "Up": -28.477,
+        "Right": 6.848,
+        "Down": -20.476,
+        "Left": 29.486
       }
     },
     {
@@ -1574,53 +1651,119 @@
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 3.566,
-        "Down": 0,
-        "Left": 0
+        "Up": -32.566,
+        "Right": -0.239,
+        "Down": -39.705,
+        "Left": -38.562
+      }
+    },
+    {
+      "Key": 207,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -23.428,
+        "Right": 0.989,
+        "Down": -17.195,
+        "Left": -12.091
+      }
+    },
+    {
+      "Key": 209,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -17.195,
+        "Right": 0,
+        "Down": -9.5,
+        "Left": 43.521
       }
     },
     {
       "Key": 210,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt2 | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0.964,
-        "Left": 0
+        "Up": -23.428,
+        "Right": 4.869,
+        "Down": 13.543,
+        "Left": 28.67
+      }
+    },
+    {
+      "Key": 211,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": -30.629,
+        "Right": 19.913,
+        "Down": -7.996,
+        "Left": -20.476
       }
     },
     {
       "Key": 212,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
         "Up": 0,
         "Right": 0,
-        "Down": 0,
-        "Left": 0.271
+        "Down": 22.768,
+        "Left": -1.794
       }
     },
     {
       "Key": 214,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: DangerAt2 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 3.284,
+        "Up": -9.5,
+        "Right": 0,
         "Down": 0,
-        "Left": 0
+        "Left": 44.941
       }
     },
     {
       "Key": 220,
       "Vision": "Up: DangerAt1 | Right: RedApple | Down: GreenApple | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 24.251,
-        "Down": 0,
+        "Up": -39.705,
+        "Right": 15.567,
+        "Down": 49.478,
+        "Left": 28.964
+      }
+    },
+    {
+      "Key": 221,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -17.195,
+        "Right": 14.594,
+        "Down": 42.863,
+        "Left": -30.629
+      }
+    },
+    {
+      "Key": 222,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: GreenApple | Left: DangerAt2",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -23.428,
+        "Right": 9.4,
+        "Down": 46.682,
+        "Left": 8.872
+      }
+    },
+    {
+      "Key": 224,
+      "Vision": "Up: DangerAt1 | Right: RedApple | Down: GreenApple | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -9.5,
+        "Right": 0.855,
+        "Down": 45.06,
         "Left": 0
       }
     },
@@ -1629,21 +1772,21 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: Nothing",
       "BestMove": "Right",
       "QValues": {
-        "Up": -30.629,
-        "Right": 21.426,
-        "Down": 4.472,
-        "Left": 5.52
+        "Up": -50,
+        "Right": 49.071,
+        "Down": 30.374,
+        "Left": 30.777
       }
     },
     {
       "Key": 226,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -20.476,
-        "Right": 3.151,
-        "Down": 16.263,
-        "Left": -23.428
+        "Up": -50,
+        "Right": 43.974,
+        "Down": 30.599,
+        "Left": -50
       }
     },
     {
@@ -1651,32 +1794,32 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": -17.195,
-        "Right": 23.388,
-        "Down": 2.831,
-        "Left": 0.844
+        "Up": -49.877,
+        "Right": 47.513,
+        "Down": 29.889,
+        "Left": 28.078
       }
     },
     {
       "Key": 228,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: RedApple",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 4.663,
-        "Down": 0,
-        "Left": 0
+        "Up": -13.55,
+        "Right": 13.854,
+        "Down": 31.621,
+        "Left": 1.419
       }
     },
     {
       "Key": 229,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: Nothing | Left: GreenApple",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 1.077,
-        "Down": 4.245,
-        "Left": 0
+        "Up": -26.085,
+        "Right": 48.528,
+        "Down": 28.112,
+        "Left": 18.358
       }
     },
     {
@@ -1684,10 +1827,10 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Right",
       "QValues": {
-        "Up": -26.085,
-        "Right": 23.498,
-        "Down": -26.085,
-        "Left": 1.653
+        "Up": -49.995,
+        "Right": 44.223,
+        "Down": -49.999,
+        "Left": 26.049
       }
     },
     {
@@ -1695,54 +1838,54 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 5.176,
-        "Down": -9.5,
-        "Left": -5
+        "Up": -49.889,
+        "Right": 42.774,
+        "Down": -49.768,
+        "Left": -49.768
       }
     },
     {
       "Key": 232,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 0,
-        "Down": -5,
-        "Left": 2.414
+        "Up": -48.455,
+        "Right": 42.342,
+        "Down": -47.093,
+        "Left": 13.366
       }
     },
     {
       "Key": 233,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 0,
-        "Down": 0,
-        "Left": 8.153
+        "Up": -9.5,
+        "Right": 43.675,
+        "Down": -17.195,
+        "Left": 0.87
       }
     },
     {
       "Key": 234,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 10.123,
-        "Down": 0,
-        "Left": 0
+        "Up": -37.291,
+        "Right": 25.02,
+        "Down": -30.629,
+        "Left": 44.204
       }
     },
     {
       "Key": 235,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -13.55,
-        "Right": 1.991,
-        "Down": 13.324,
-        "Left": 1.268
+        "Up": -48.874,
+        "Right": 45.838,
+        "Down": 25.511,
+        "Left": 19.735
       }
     },
     {
@@ -1750,10 +1893,10 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 7.353,
-        "Down": 1.66,
-        "Left": -5
+        "Up": -49.927,
+        "Right": 40.502,
+        "Down": 24.89,
+        "Left": -49.91
       }
     },
     {
@@ -1761,54 +1904,54 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": -5,
-        "Right": 4.654,
-        "Down": 0,
-        "Left": 0
+        "Up": -37.291,
+        "Right": 43.153,
+        "Down": 21.079,
+        "Left": 9.647
       }
     },
     {
       "Key": 238,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: RedApple",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
         "Up": 0,
-        "Right": 0,
-        "Down": 0.933,
-        "Left": 0
+        "Right": 41.055,
+        "Down": 0,
+        "Left": 1.011
       }
     },
     {
       "Key": 239,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: DangerAt2 | Left: GreenApple",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 1.544,
-        "Left": 0
+        "Up": -17.195,
+        "Right": 3.916,
+        "Down": 14.967,
+        "Left": 44.705
       }
     },
     {
       "Key": 240,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: RedApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 7.105,
-        "Left": 0
+        "Up": -5,
+        "Right": 13.319,
+        "Down": 3.341,
+        "Left": 27.389
       }
     },
     {
       "Key": 241,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": -5
+        "Up": -20.476,
+        "Right": 11.102,
+        "Down": 22.002,
+        "Left": -20.476
       }
     },
     {
@@ -1816,21 +1959,32 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: RedApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
+        "Up": -13.55,
+        "Right": 10.117,
+        "Down": 19.923,
+        "Left": -3.162
+      }
+    },
+    {
+      "Key": 244,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: RedApple | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
         "Up": 0,
         "Right": 0,
-        "Down": 2.791,
+        "Down": 17.457,
         "Left": 0
       }
     },
     {
       "Key": 245,
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: GreenApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": -17.195,
-        "Right": 0,
-        "Down": 33.278,
-        "Left": 2.576
+        "Up": -49.952,
+        "Right": 45.788,
+        "Down": 41.303,
+        "Left": 28.59
       }
     },
     {
@@ -1838,10 +1992,10 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -9.5,
-        "Right": 0,
-        "Down": 11.11,
-        "Left": -5
+        "Up": -49.461,
+        "Right": 35.865,
+        "Down": 45.225,
+        "Left": -49.515
       }
     },
     {
@@ -1849,10 +2003,21 @@
       "Vision": "Up: DangerAt1 | Right: GreenApple | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
+        "Up": -44.529,
+        "Right": 33.203,
+        "Down": 44.091,
+        "Left": 18.162
+      }
+    },
+    {
+      "Key": 248,
+      "Vision": "Up: DangerAt1 | Right: GreenApple | Down: GreenApple | Left: RedApple",
+      "BestMove": "Left",
+      "QValues": {
         "Up": -5,
-        "Right": 0,
-        "Down": 11.332,
-        "Left": 0.647
+        "Right": 4.657,
+        "Down": 0,
+        "Left": 17.181
       }
     },
     {
@@ -1860,31 +2025,31 @@
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: Nothing | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 4.74,
+        "Up": 8.579,
         "Right": -0.01,
-        "Down": -0.048,
-        "Left": -0.01
+        "Down": 0,
+        "Left": 0
       }
     },
     {
       "Key": 251,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 7.366,
-        "Right": 10.697,
-        "Down": 16.556,
-        "Left": -40.735
+        "Up": 29.113,
+        "Right": 34.699,
+        "Down": 27.515,
+        "Left": -50
       }
     },
     {
-      "Key": 254,
-      "Vision": "Up: DangerAt2 | Right: Nothing | Down: Nothing | Left: GreenApple",
-      "BestMove": "Down",
+      "Key": 252,
+      "Vision": "Up: DangerAt2 | Right: Nothing | Down: Nothing | Left: DangerAt2",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
+        "Up": 8.408,
         "Right": 0,
-        "Down": 0.156,
+        "Down": 0,
         "Left": 0
       }
     },
@@ -1893,10 +2058,10 @@
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 19.215,
-        "Right": 3.688,
-        "Down": -45.076,
-        "Left": 8.572
+        "Up": 35.14,
+        "Right": 25.913,
+        "Down": -50,
+        "Left": 25.743
       }
     },
     {
@@ -1904,10 +2069,10 @@
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 2.982,
-        "Right": 15.406,
-        "Down": -23.428,
-        "Left": -20.476
+        "Up": 15.016,
+        "Right": 31.848,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -1915,65 +2080,65 @@
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Right",
       "QValues": {
-        "Up": -0.011,
-        "Right": 14.765,
-        "Down": -9.5,
-        "Left": 0.083
+        "Up": 21.797,
+        "Right": 33.997,
+        "Down": -49.975,
+        "Left": 7.305
       }
     },
     {
       "Key": 258,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 4.019,
-        "Right": -0.013,
-        "Down": -9.5,
-        "Left": 0
+        "Up": 12.322,
+        "Right": 33.098,
+        "Down": -26.085,
+        "Left": 7.518
       }
     },
     {
       "Key": 259,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 1.48,
-        "Right": 12.762,
-        "Down": -17.195,
-        "Left": -0.018
+        "Up": 25.854,
+        "Right": 25.526,
+        "Down": -49.647,
+        "Left": 46.788
       }
     },
     {
       "Key": 261,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 4.294,
-        "Left": -5
+        "Up": 15.538,
+        "Right": 29.333,
+        "Down": 19.755,
+        "Left": -49.941
       }
     },
     {
       "Key": 266,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 2.718,
-        "Left": -5
+        "Up": 17.135,
+        "Right": 35.426,
+        "Down": 9.932,
+        "Left": -34.309
       }
     },
     {
       "Key": 270,
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: GreenApple | Left: Nothing",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 0.945,
+        "Up": 0,
         "Right": 0,
-        "Down": 1.866,
-        "Left": 0
+        "Down": 0,
+        "Left": 0.626
       }
     },
     {
@@ -1981,10 +2146,10 @@
       "Vision": "Up: DangerAt2 | Right: Nothing | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 2.465,
-        "Right": -0.019,
-        "Down": 29.915,
-        "Left": -9.5
+        "Up": 25.223,
+        "Right": 26.568,
+        "Down": 45.551,
+        "Left": -49.791
       }
     },
     {
@@ -1992,10 +2157,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": 8.705,
-        "Right": -47.093,
-        "Down": 16.903,
-        "Left": 10.512
+        "Up": 24.301,
+        "Right": -50,
+        "Down": 32.142,
+        "Left": 27.301
       }
     },
     {
@@ -2003,10 +2168,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": -0.006,
-        "Right": -13.55,
-        "Down": 16.162,
-        "Left": -13.55
+        "Up": 6.615,
+        "Right": -49.999,
+        "Down": 28.404,
+        "Left": -50
       }
     },
     {
@@ -2014,21 +2179,32 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": 1.186,
-        "Right": -20.476,
-        "Down": 10.069,
-        "Left": -0
+        "Up": 3.247,
+        "Right": -49.979,
+        "Down": 29.154,
+        "Left": 22.894
+      }
+    },
+    {
+      "Key": 278,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: RedApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 12.278,
+        "Right": -30.629,
+        "Down": 33.912,
+        "Left": 2.828
       }
     },
     {
       "Key": 279,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
-      "BestMove": "Down",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 2.687,
-        "Right": -20.476,
-        "Down": 14.666,
-        "Left": 1.414
+        "Up": 27.001,
+        "Right": -50,
+        "Down": 29.856,
+        "Left": 45.655
       }
     },
     {
@@ -2036,10 +2212,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 5.892,
-        "Right": -34.309,
-        "Down": -30.629,
-        "Left": 17.101
+        "Up": 19.078,
+        "Right": -50,
+        "Down": -50,
+        "Left": 33.073
       }
     },
     {
@@ -2047,10 +2223,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 1.56,
-        "Right": 0,
-        "Down": -5,
-        "Left": 0
+        "Up": -24.257,
+        "Right": -49.941,
+        "Down": -49.812,
+        "Left": -49.919
       }
     },
     {
@@ -2058,21 +2234,21 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -9.5,
-        "Left": 1.721
+        "Up": -17.352,
+        "Right": -47.093,
+        "Down": -48.874,
+        "Left": 17.965
       }
     },
     {
       "Key": 283,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 7.649
+        "Up": 29.296,
+        "Right": -20.476,
+        "Down": -17.195,
+        "Left": 2.036
       }
     },
     {
@@ -2080,43 +2256,54 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 1.482,
-        "Right": -9.5,
-        "Down": -9.5,
-        "Left": 12.899
+        "Up": 19.597,
+        "Right": -49.791,
+        "Down": -49.91,
+        "Left": 44.366
       }
     },
     {
       "Key": 285,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 8.646,
-        "Right": -5,
-        "Down": 1.205,
-        "Left": 0
+        "Up": 20.507,
+        "Right": -49.941,
+        "Down": 19.807,
+        "Left": 29.892
       }
     },
     {
       "Key": 286,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0.862,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": -27.04,
+        "Right": -45.076,
+        "Down": -6.068,
+        "Left": -40.735
       }
     },
     {
       "Key": 287,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
+        "Up": -3.095,
+        "Right": -28.477,
+        "Down": 11.254,
+        "Left": -0.883
+      }
+    },
+    {
+      "Key": 288,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt2 | Left: RedApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 21.268,
+        "Right": -5,
         "Down": 0,
-        "Left": 0.065
+        "Left": 0
       }
     },
     {
@@ -2124,32 +2311,43 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: DangerAt2 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 5.481
+        "Up": 24.197,
+        "Right": -43.246,
+        "Down": 21.081,
+        "Left": 42.407
       }
     },
     {
       "Key": 290,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: RedApple | Left: Nothing",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 1.663,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 9.62,
+        "Right": -28.477,
+        "Down": 11.232,
+        "Left": 29.892
       }
     },
     {
       "Key": 291,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 3.778,
-        "Left": 0
+        "Up": 9.1,
+        "Right": -26.085,
+        "Down": -17.925,
+        "Left": -17.195
+      }
+    },
+    {
+      "Key": 292,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: RedApple | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -3.049,
+        "Right": -13.55,
+        "Down": -0.46,
+        "Left": 26.658
       }
     },
     {
@@ -2157,10 +2355,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: RedApple | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0.864
+        "Up": 4.289,
+        "Right": -5,
+        "Down": 5.498,
+        "Left": 47.23
       }
     },
     {
@@ -2168,32 +2366,43 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": 1.693,
-        "Right": -5,
-        "Down": 28.432,
-        "Left": 3.664
+        "Up": 25.723,
+        "Right": -49.919,
+        "Down": 44.044,
+        "Left": 27.179
       }
     },
     {
       "Key": 296,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 7.518,
-        "Right": -5,
-        "Down": -0.01,
-        "Left": 0
+        "Up": 12.423,
+        "Right": -46.411,
+        "Down": 40.369,
+        "Left": -47.88
       }
     },
     {
       "Key": 297,
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 16.153,
+        "Right": -44.529,
+        "Down": 42.072,
+        "Left": 20.007
+      }
+    },
+    {
+      "Key": 298,
+      "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: RedApple",
       "BestMove": "Up",
       "QValues": {
-        "Up": 4.822,
+        "Up": 28.493,
         "Right": -5,
-        "Down": 0,
-        "Left": -0.002
+        "Down": 11.025,
+        "Left": 3.564
       }
     },
     {
@@ -2201,10 +2410,10 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt1 | Down: GreenApple | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 1.141
+        "Up": 17.64,
+        "Right": -38.562,
+        "Down": 30.278,
+        "Left": 45.955
       }
     },
     {
@@ -2213,31 +2422,20 @@
       "BestMove": "Right",
       "QValues": {
         "Up": 0,
-        "Right": 6.577,
+        "Right": 4.373,
         "Down": 0,
-        "Left": 0.309
+        "Left": 0
       }
     },
     {
       "Key": 301,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 15.559,
-        "Right": 0.157,
-        "Down": 0,
-        "Left": -9.5
-      }
-    },
-    {
-      "Key": 304,
-      "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: Nothing | Left: GreenApple",
-      "BestMove": "Up",
-      "QValues": {
-        "Up": 1.721,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 5.595,
+        "Right": 24.039,
+        "Down": 27.669,
+        "Left": -49.972
       }
     },
     {
@@ -2245,98 +2443,120 @@
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 6.433,
-        "Right": 5.147,
-        "Down": -32.566,
-        "Left": 16.548
+        "Up": 21.619,
+        "Right": 18.955,
+        "Down": -49.947,
+        "Left": 28.957
       }
     },
     {
       "Key": 306,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 1.104,
-        "Right": 7.467,
-        "Down": 0,
-        "Left": -9.5
+        "Up": 2.738,
+        "Right": -12.392,
+        "Down": -49.179,
+        "Left": -47.88
       }
     },
     {
       "Key": 307,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 1.619,
-        "Right": 0,
-        "Down": 0,
-        "Left": 6.416
+        "Up": 10.457,
+        "Right": -15.801,
+        "Down": -26.085,
+        "Left": -10.912
       }
     },
     {
       "Key": 308,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 1.366,
-        "Down": 0,
-        "Left": 2.996
+        "Up": 22.914,
+        "Right": 0,
+        "Down": -9.5,
+        "Left": 2.296
       }
     },
     {
       "Key": 309,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 22.918,
+        "Right": 14.734,
+        "Down": -40.735,
+        "Left": 44.392
+      }
+    },
+    {
+      "Key": 311,
+      "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": -0.007,
-        "Right": 10.963,
-        "Down": -5,
-        "Left": 0
+        "Up": -7.08,
+        "Right": 8.426,
+        "Down": -6.08,
+        "Left": -38.562
+      }
+    },
+    {
+      "Key": 316,
+      "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: RedApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -2.571,
+        "Right": 2.778,
+        "Down": 14.242,
+        "Left": -5
       }
     },
     {
       "Key": 321,
       "Vision": "Up: DangerAt2 | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 1.221,
-        "Right": 0,
-        "Down": 0,
-        "Left": -5
+        "Up": 19.02,
+        "Right": 23.5,
+        "Down": 43.11,
+        "Left": -40.735
       }
     },
     {
       "Key": 326,
       "Vision": "Up: DangerAt2 | Right: RedApple | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": -0.01,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 13.712,
+        "Right": 18.208,
+        "Down": 32.684,
+        "Left": -20.476
       }
     },
     {
       "Key": 330,
       "Vision": "Up: DangerAt2 | Right: RedApple | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Left",
       "QValues": {
-        "Up": -0.011,
-        "Right": 16.152,
-        "Down": 0,
-        "Left": 0.638
+        "Up": 7.887,
+        "Right": 0.245,
+        "Down": -5,
+        "Left": 29.421
       }
     },
     {
       "Key": 331,
       "Vision": "Up: DangerAt2 | Right: RedApple | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 6.652,
-        "Down": -5,
-        "Left": 0
+        "Up": 23.484,
+        "Right": 4.564,
+        "Down": -26.085,
+        "Left": -32.566
       }
     },
     {
@@ -2345,7 +2565,7 @@
       "BestMove": "Right",
       "QValues": {
         "Up": 0,
-        "Right": 2.381,
+        "Right": 16.828,
         "Down": 0,
         "Left": 0
       }
@@ -2353,10 +2573,43 @@
     {
       "Key": 334,
       "Vision": "Up: DangerAt2 | Right: RedApple | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 29.2,
+        "Right": 4.873,
+        "Down": 0,
+        "Left": 8.063
+      }
+    },
+    {
+      "Key": 336,
+      "Vision": "Up: DangerAt2 | Right: RedApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 24.408,
+        "Right": 3.709,
+        "Down": 2.822,
+        "Left": -17.195
+      }
+    },
+    {
+      "Key": 346,
+      "Vision": "Up: DangerAt2 | Right: RedApple | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
         "Up": 0,
-        "Right": 2.224,
+        "Right": 23.76,
+        "Down": 4.65,
+        "Left": -9.5
+      }
+    },
+    {
+      "Key": 350,
+      "Vision": "Up: DangerAt2 | Right: GreenApple | Down: Nothing | Left: Nothing",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 1.985,
+        "Right": 0,
         "Down": 0,
         "Left": 0
       }
@@ -2366,21 +2619,21 @@
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: Nothing | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0.73,
-        "Right": 12.822,
-        "Down": 3.358,
-        "Left": -13.55
+        "Up": 26.192,
+        "Right": 50.617,
+        "Down": 30.216,
+        "Left": -50
       }
     },
     {
       "Key": 355,
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 2.057,
-        "Right": 2.518,
-        "Down": -17.195,
-        "Left": 13.464
+        "Up": 27.315,
+        "Right": 47.135,
+        "Down": -49.515,
+        "Left": 25.053
       }
     },
     {
@@ -2388,54 +2641,87 @@
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0.363,
-        "Right": 3.687,
-        "Down": -9.5,
-        "Left": 0
+        "Up": 23.431,
+        "Right": 43.385,
+        "Down": -49.889,
+        "Left": -49.812
       }
     },
     {
       "Key": 357,
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
+        "Up": 20.878,
+        "Right": 43.33,
+        "Down": -42.495,
+        "Left": 9.055
+      }
+    },
+    {
+      "Key": 358,
+      "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt1 | Left: RedApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 30.904,
+        "Right": 6.542,
         "Down": 0,
-        "Left": 0.816
+        "Left": 1.943
       }
     },
     {
       "Key": 359,
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 1.217,
-        "Right": 0,
-        "Down": -5,
-        "Left": 0
+        "Up": 4.993,
+        "Right": 43.706,
+        "Down": -13.55,
+        "Left": 13.499
+      }
+    },
+    {
+      "Key": 361,
+      "Vision": "Up: DangerAt2 | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 20.989,
+        "Right": 42.267,
+        "Down": 25.63,
+        "Left": -43.921
+      }
+    },
+    {
+      "Key": 366,
+      "Vision": "Up: DangerAt2 | Right: GreenApple | Down: RedApple | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 10.298,
+        "Right": 44.556,
+        "Down": 13.163,
+        "Left": -23.428
       }
     },
     {
       "Key": 371,
       "Vision": "Up: DangerAt2 | Right: GreenApple | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 6.903,
-        "Right": -0.01,
-        "Down": 0,
-        "Left": 0
+        "Up": 19.402,
+        "Right": 47.22,
+        "Down": 33.222,
+        "Left": -44.529
       }
     },
     {
       "Key": 376,
       "Vision": "Up: RedApple | Right: Nothing | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 29.429,
-        "Right": 2.041,
-        "Down": 0.657,
-        "Left": -13.55
+        "Up": 18.543,
+        "Right": 36.015,
+        "Down": 25.207,
+        "Left": -48.283
       }
     },
     {
@@ -2443,43 +2729,43 @@
       "Vision": "Up: RedApple | Right: Nothing | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 29.997,
-        "Right": 0.301,
-        "Down": -17.195,
-        "Left": -0.003
+        "Up": 29.421,
+        "Right": 21.837,
+        "Down": -48.455,
+        "Left": 21.598
       }
     },
     {
       "Key": 381,
       "Vision": "Up: RedApple | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 18.359,
-        "Right": 0,
-        "Down": 0,
-        "Left": -5
+        "Up": 18.721,
+        "Right": 34.991,
+        "Down": -44.529,
+        "Left": -46.769
       }
     },
     {
       "Key": 382,
       "Vision": "Up: RedApple | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 3.549,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 10.648,
+        "Right": 31.692,
+        "Down": -34.309,
+        "Left": 10.342
       }
     },
     {
       "Key": 384,
       "Vision": "Up: RedApple | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 9.631,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 3.181,
+        "Right": 12.043,
+        "Down": -9.5,
+        "Left": 49.929
       }
     },
     {
@@ -2487,43 +2773,43 @@
       "Vision": "Up: RedApple | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0.861,
-        "Down": 0,
-        "Left": 0
+        "Up": 6.599,
+        "Right": 34.697,
+        "Down": 16.578,
+        "Left": -20.476
       }
     },
     {
       "Key": 396,
       "Vision": "Up: RedApple | Right: Nothing | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 2.434,
-        "Down": 0,
-        "Left": 0
+        "Up": 6.07,
+        "Right": 2.872,
+        "Down": 45.487,
+        "Left": -9.5
       }
     },
     {
       "Key": 400,
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: Nothing | Left: Nothing",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 34.971,
-        "Right": -13.55,
-        "Down": 0,
-        "Left": 0.338
+        "Up": 12.737,
+        "Right": -48.283,
+        "Down": 31.694,
+        "Left": 23.349
       }
     },
     {
       "Key": 401,
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 6.755,
-        "Right": 0,
-        "Down": 0,
-        "Left": -5
+        "Up": 6.348,
+        "Right": -26.085,
+        "Down": 30.726,
+        "Left": -17.195
       }
     },
     {
@@ -2531,10 +2817,10 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 3.456
+        "Up": 0.234,
+        "Right": -17.195,
+        "Down": 12.341,
+        "Left": 30.268
       }
     },
     {
@@ -2542,10 +2828,10 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 24.161
+        "Up": 12.995,
+        "Right": -43.246,
+        "Down": 25.958,
+        "Left": 49.023
       }
     },
     {
@@ -2553,43 +2839,98 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 7.461
+        "Up": 16.636,
+        "Right": -41.661,
+        "Down": -44.529,
+        "Left": 32.327
+      }
+    },
+    {
+      "Key": 406,
+      "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 2.649,
+        "Right": -30.629,
+        "Down": -30.629,
+        "Left": -30.629
+      }
+    },
+    {
+      "Key": 407,
+      "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0.577,
+        "Right": -9.5,
+        "Down": -13.55,
+        "Left": 24.715
       }
     },
     {
       "Key": 409,
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 12.402,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 6.022,
+        "Right": -13.55,
+        "Down": -17.195,
+        "Left": 46.164
       }
     },
     {
       "Key": 410,
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 17.88,
+        "Right": -34.309,
+        "Down": 32.155,
+        "Left": 9.376
+      }
+    },
+    {
+      "Key": 411,
+      "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 12.076,
+        "Right": -26.085,
+        "Down": -10.271,
+        "Left": -13.55
+      }
+    },
+    {
+      "Key": 412,
+      "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
+        "Up": 2.564,
         "Right": -5,
-        "Down": 0,
-        "Left": 0.821
+        "Down": 5.677,
+        "Left": 20.519
+      }
+    },
+    {
+      "Key": 414,
+      "Vision": "Up: RedApple | Right: DangerAt1 | Down: DangerAt2 | Left: GreenApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 7.42,
+        "Right": -26.085,
+        "Down": 27.757,
+        "Left": 19.472
       }
     },
     {
       "Key": 420,
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 5.92,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 4.327,
+        "Right": -26.085,
+        "Down": 46.502,
+        "Left": 9.34
       }
     },
     {
@@ -2597,9 +2938,9 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0.062,
+        "Up": 3.028,
+        "Right": -9.5,
+        "Down": 42.379,
         "Left": 0
       }
     },
@@ -2608,10 +2949,10 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -0.01,
-        "Left": 1.48
+        "Up": -0.285,
+        "Right": -13.55,
+        "Down": 7.288,
+        "Left": 30.482
       }
     },
     {
@@ -2619,20 +2960,20 @@
       "Vision": "Up: RedApple | Right: DangerAt1 | Down: GreenApple | Left: GreenApple",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 5.41,
-        "Left": 0
+        "Up": 2.021,
+        "Right": -13.55,
+        "Down": 46.273,
+        "Left": 4.418
       }
     },
     {
       "Key": 426,
       "Vision": "Up: RedApple | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 21.114,
-        "Right": 0,
-        "Down": -0.012,
+        "Up": 6.07,
+        "Right": 31.353,
+        "Down": 7.249,
         "Left": -5
       }
     },
@@ -2641,43 +2982,76 @@
       "Vision": "Up: RedApple | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 9.625
+        "Up": 15.059,
+        "Right": 13.67,
+        "Down": -17.195,
+        "Left": 26.507
       }
     },
     {
       "Key": 431,
       "Vision": "Up: RedApple | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Left",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": -0.01,
+        "Up": 8.327,
+        "Right": 10.389,
+        "Down": -13.55,
+        "Left": -20.476
+      }
+    },
+    {
+      "Key": 432,
+      "Vision": "Up: RedApple | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 3.09,
+        "Right": 26.236,
         "Down": 0,
-        "Left": 0
+        "Left": -3.64
       }
     },
     {
       "Key": 434,
       "Vision": "Up: RedApple | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
+        "Down": -13.55,
+        "Left": 44.02
+      }
+    },
+    {
+      "Key": 436,
+      "Vision": "Up: RedApple | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 9.143,
-        "Right": 0,
-        "Down": -5,
+        "Up": 11.894,
+        "Right": 3.584,
+        "Down": -2.538,
+        "Left": 0
+      }
+    },
+    {
+      "Key": 446,
+      "Vision": "Up: RedApple | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": -2.269,
+        "Right": 2.724,
+        "Down": 45.476,
         "Left": 0
       }
     },
     {
       "Key": 476,
       "Vision": "Up: RedApple | Right: GreenApple | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 4.549,
-        "Left": -5
+        "Up": 17.258,
+        "Right": 48.551,
+        "Down": 24.563,
+        "Left": -41.661
       }
     },
     {
@@ -2685,10 +3059,10 @@
       "Vision": "Up: RedApple | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": -9.5,
-        "Left": 3.271
+        "Up": 6.303,
+        "Right": 4.582,
+        "Down": -20.476,
+        "Left": 31.454
       }
     },
     {
@@ -2696,21 +3070,54 @@
       "Vision": "Up: RedApple | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 3.54,
-        "Down": -5,
-        "Left": 0
+        "Up": 6.518,
+        "Right": 44.525,
+        "Down": -13.55,
+        "Left": -30.629
       }
     },
     {
-      "Key": 500,
-      "Vision": "Up: GreenApple | Right: Nothing | Down: Nothing | Left: Nothing",
-      "BestMove": "Up",
+      "Key": 482,
+      "Vision": "Up: RedApple | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 6.752,
-        "Right": 0.993,
+        "Up": 2.35,
+        "Right": 4.542,
+        "Down": -9.5,
+        "Left": 25.619
+      }
+    },
+    {
+      "Key": 484,
+      "Vision": "Up: RedApple | Right: GreenApple | Down: DangerAt1 | Left: GreenApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 1.622,
+        "Right": 0,
         "Down": 0,
-        "Left": 0
+        "Left": 42.747
+      }
+    },
+    {
+      "Key": 486,
+      "Vision": "Up: RedApple | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Right",
+      "QValues": {
+        "Up": 3.672,
+        "Right": 45.142,
+        "Down": 5.998,
+        "Left": -20.476
+      }
+    },
+    {
+      "Key": 496,
+      "Vision": "Up: RedApple | Right: GreenApple | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 3.571,
+        "Right": 4.552,
+        "Down": 48.249,
+        "Left": -5
       }
     },
     {
@@ -2718,21 +3125,10 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: Nothing | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 33.357,
-        "Right": 12.68,
-        "Down": 11.296,
-        "Left": -46.769
-      }
-    },
-    {
-      "Key": 504,
-      "Vision": "Up: GreenApple | Right: Nothing | Down: Nothing | Left: GreenApple",
-      "BestMove": "Left",
-      "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0.165
+        "Up": 47.662,
+        "Right": 31.952,
+        "Down": 29.996,
+        "Left": -50
       }
     },
     {
@@ -2740,10 +3136,10 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 32.374,
-        "Right": 18.53,
-        "Down": -49.863,
-        "Left": 15.161
+        "Up": 51.378,
+        "Right": 32.66,
+        "Down": -50,
+        "Left": 31.152
       }
     },
     {
@@ -2751,10 +3147,10 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 31.407,
-        "Right": 3.705,
-        "Down": -20.476,
-        "Left": -26.085
+        "Up": 44.074,
+        "Right": 31.487,
+        "Down": -50,
+        "Left": -50
       }
     },
     {
@@ -2762,21 +3158,21 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Up",
       "QValues": {
-        "Up": 24.292,
-        "Right": 3.964,
-        "Down": -32.566,
-        "Left": 1.827
+        "Up": 48.342,
+        "Right": 30.49,
+        "Down": -50,
+        "Left": 26.52
       }
     },
     {
       "Key": 508,
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0.811,
-        "Down": -5,
-        "Left": 19.569
+        "Up": 46.612,
+        "Right": 24.53,
+        "Down": -47.645,
+        "Left": 17.523
       }
     },
     {
@@ -2784,10 +3180,10 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Up",
       "QValues": {
-        "Up": 32.141,
-        "Right": 2.738,
-        "Down": -17.195,
-        "Left": 2.935
+        "Up": 47.982,
+        "Right": 29.036,
+        "Down": -49.889,
+        "Left": 42.669
       }
     },
     {
@@ -2798,7 +3194,7 @@
         "Up": 0,
         "Right": 0,
         "Down": 0,
-        "Left": 3.29
+        "Left": 2.456
       }
     },
     {
@@ -2806,21 +3202,21 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: DangerAt2 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 27.802,
-        "Right": 0.453,
-        "Down": 1.267,
-        "Left": -17.195
+        "Up": 47.24,
+        "Right": 30.806,
+        "Down": 25.193,
+        "Left": -49.812
       }
     },
     {
       "Key": 516,
       "Vision": "Up: GreenApple | Right: Nothing | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 2.764,
-        "Down": 0,
-        "Left": 0
+        "Up": 47.449,
+        "Right": 2.599,
+        "Down": 2.38,
+        "Left": -20.476
       }
     },
     {
@@ -2828,10 +3224,10 @@
       "Vision": "Up: GreenApple | Right: Nothing | Down: GreenApple | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 23.397,
-        "Right": 1.767,
-        "Down": 0,
-        "Left": -9.5
+        "Up": 45.636,
+        "Right": 16.108,
+        "Down": 22.009,
+        "Left": -37.291
       }
     },
     {
@@ -2839,21 +3235,21 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 31.22,
-        "Right": -45.569,
-        "Down": 6.207,
-        "Left": 8.298
+        "Up": 48.276,
+        "Right": -50,
+        "Down": 28.62,
+        "Left": 31.193
       }
     },
     {
       "Key": 526,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0.153,
-        "Right": -13.55,
-        "Down": 13.469,
-        "Left": -17.195
+        "Up": 42.589,
+        "Right": -49.998,
+        "Down": 28.009,
+        "Left": -49.998
       }
     },
     {
@@ -2861,32 +3257,32 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: DangerAt2",
       "BestMove": "Up",
       "QValues": {
-        "Up": 20.5,
-        "Right": -5,
-        "Down": 0.063,
-        "Left": 0.223
+        "Up": 45.532,
+        "Right": -49.9,
+        "Down": 25.161,
+        "Left": 25.681
       }
     },
     {
       "Key": 528,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: RedApple",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 6.793,
+        "Up": 12.077,
         "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Down": 29.827,
+        "Left": 6.721
       }
     },
     {
       "Key": 529,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: Nothing | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 31.742,
-        "Right": -13.55,
-        "Down": 1.9,
-        "Left": 4.865
+        "Up": 39.717,
+        "Right": -49.742,
+        "Down": 28.828,
+        "Left": 47.609
       }
     },
     {
@@ -2894,10 +3290,10 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 28.135,
-        "Right": -17.195,
-        "Down": -17.195,
-        "Left": 5.039
+        "Up": 40.328,
+        "Right": -50,
+        "Down": -50,
+        "Left": 28.565
       }
     },
     {
@@ -2905,43 +3301,43 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 13.85,
-        "Right": -5,
-        "Down": -5,
-        "Left": -5
+        "Up": 32.019,
+        "Right": -49.179,
+        "Down": -49.564,
+        "Left": -49.515
       }
     },
     {
       "Key": 532,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": -0.019,
-        "Right": -13.55,
-        "Down": -5,
-        "Left": 10.636
+        "Up": 35.684,
+        "Right": -49.9,
+        "Down": -49.934,
+        "Left": 24.993
       }
     },
     {
       "Key": 533,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: RedApple",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": -5,
-        "Left": 8.321
+        "Up": 41.045,
+        "Right": -17.195,
+        "Down": -26.085,
+        "Left": 6.223
       }
     },
     {
       "Key": 534,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Up",
+      "BestMove": "Left",
       "QValues": {
-        "Up": 22.791,
-        "Right": 0,
-        "Down": -5,
-        "Left": 0
+        "Up": 38.863,
+        "Right": -48.609,
+        "Down": -48.874,
+        "Left": 44.907
       }
     },
     {
@@ -2949,32 +3345,43 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 20.941,
-        "Right": 0,
-        "Down": 1.651,
-        "Left": 0.287
+        "Up": 45.006,
+        "Right": -49.889,
+        "Down": 25.701,
+        "Left": 28.117
       }
     },
     {
       "Key": 536,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": -0.01,
-        "Right": -9.5,
-        "Down": 3.005,
-        "Left": -5
+        "Up": 44.565,
+        "Right": -45.569,
+        "Down": 3.115,
+        "Left": -46.411
       }
     },
     {
       "Key": 537,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: DangerAt2",
-      "BestMove": "Left",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0,
-        "Left": 4.826
+        "Up": 42.173,
+        "Right": -44.529,
+        "Down": 12.4,
+        "Left": 26.315
+      }
+    },
+    {
+      "Key": 538,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: RedApple",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 11.882,
+        "Right": -9.5,
+        "Down": 20.911,
+        "Left": 0
       }
     },
     {
@@ -2982,10 +3389,10 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: DangerAt2 | Left: GreenApple",
       "BestMove": "Left",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0.364,
-        "Left": 7.744
+        "Up": 32.953,
+        "Right": -37.291,
+        "Down": 20.31,
+        "Left": 44.122
       }
     },
     {
@@ -2993,10 +3400,43 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: RedApple | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 8.092,
+        "Up": 49.599,
+        "Right": -20.476,
+        "Down": 4.394,
+        "Left": 12.502
+      }
+    },
+    {
+      "Key": 541,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: RedApple | Left: DangerAt1",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 42.992,
+        "Right": -9.5,
+        "Down": 2.267,
+        "Left": -17.195
+      }
+    },
+    {
+      "Key": 542,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: RedApple | Left: DangerAt2",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 9.113,
+        "Right": 0,
+        "Down": -1.037,
+        "Left": 31.062
+      }
+    },
+    {
+      "Key": 544,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: RedApple | Left: GreenApple",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 45.185,
         "Right": -5,
-        "Down": 0,
-        "Left": 0.464
+        "Down": 0.709,
+        "Left": 15.315
       }
     },
     {
@@ -3004,21 +3444,21 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: GreenApple | Left: Nothing",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 9.581,
-        "Left": -0.01
+        "Up": 23.998,
+        "Right": -38.562,
+        "Down": 46.718,
+        "Left": 26.791
       }
     },
     {
       "Key": 546,
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Down",
       "QValues": {
-        "Up": 0,
-        "Right": -5,
-        "Down": 0,
-        "Left": 0
+        "Up": 26.849,
+        "Right": -37.291,
+        "Down": 43.779,
+        "Left": -34.309
       }
     },
     {
@@ -3026,10 +3466,32 @@
       "Vision": "Up: GreenApple | Right: DangerAt1 | Down: GreenApple | Left: DangerAt2",
       "BestMove": "Down",
       "QValues": {
-        "Up": 0,
+        "Up": 13.288,
+        "Right": -20.476,
+        "Down": 43.413,
+        "Left": 9.724
+      }
+    },
+    {
+      "Key": 548,
+      "Vision": "Up: GreenApple | Right: DangerAt1 | Down: GreenApple | Left: RedApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.011,
         "Right": 0,
-        "Down": 7.681,
-        "Left": 0
+        "Down": 0,
+        "Left": 17.426
+      }
+    },
+    {
+      "Key": 550,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: Nothing | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": -0.01,
+        "Right": 0,
+        "Down": -0.01,
+        "Left": 0.289
       }
     },
     {
@@ -3037,10 +3499,10 @@
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: Nothing | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 20.833,
-        "Right": 4.569,
-        "Down": 1.851,
-        "Left": -20.476
+        "Up": 46.916,
+        "Right": 28.705,
+        "Down": 25.982,
+        "Left": -49.831
       }
     },
     {
@@ -3048,21 +3510,21 @@
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 29.802,
-        "Right": 5.734,
-        "Down": -28.477,
-        "Left": 8.425
+        "Up": 47.872,
+        "Right": 30.207,
+        "Down": -50,
+        "Left": 30.023
       }
     },
     {
       "Key": 556,
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 10.629,
-        "Down": -5,
-        "Left": -5
+        "Up": 41.362,
+        "Right": 27.413,
+        "Down": -49.791,
+        "Left": -49.335
       }
     },
     {
@@ -3070,54 +3532,76 @@
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: DangerAt2",
       "BestMove": "Up",
       "QValues": {
-        "Up": 12.793,
-        "Right": 0.561,
-        "Down": -5,
-        "Left": 0
+        "Up": 38.853,
+        "Right": 21.659,
+        "Down": -43.246,
+        "Left": 19.085
+      }
+    },
+    {
+      "Key": 558,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: RedApple",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": 2.458,
+        "Down": -20.476,
+        "Left": 21.814
       }
     },
     {
       "Key": 559,
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt1 | Left: GreenApple",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 3.071,
-        "Right": 11.708,
+        "Up": 45.573,
+        "Right": 18.363,
+        "Down": -28.477,
+        "Left": 33.026
+      }
+    },
+    {
+      "Key": 560,
+      "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt2 | Left: Nothing",
+      "BestMove": "Left",
+      "QValues": {
+        "Up": 0,
+        "Right": 0,
         "Down": 0,
-        "Left": 0
+        "Left": 4.768
       }
     },
     {
       "Key": 561,
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 0.065,
-        "Left": 0
+        "Up": 44.922,
+        "Right": 16.469,
+        "Down": 16.295,
+        "Left": -37.291
       }
     },
     {
       "Key": 566,
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: RedApple | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 3.568,
-        "Left": 0
+        "Up": 7.295,
+        "Right": 29.165,
+        "Down": 0,
+        "Left": -9.5
       }
     },
     {
       "Key": 571,
       "Vision": "Up: GreenApple | Right: DangerAt2 | Down: GreenApple | Left: DangerAt1",
-      "BestMove": "Up",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 6.636,
-        "Right": 1.332,
-        "Down": 0,
-        "Left": -5
+        "Up": 7.835,
+        "Right": 26.769,
+        "Down": 8.924,
+        "Left": -17.195
       }
     },
     {
@@ -3125,21 +3609,21 @@
       "Vision": "Up: GreenApple | Right: RedApple | Down: Nothing | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 3.24,
-        "Right": 0,
-        "Down": 3.105,
-        "Left": 0
+        "Up": 45.35,
+        "Right": 1.43,
+        "Down": 4.326,
+        "Left": -17.195
       }
     },
     {
       "Key": 580,
       "Vision": "Up: GreenApple | Right: RedApple | Down: DangerAt1 | Left: Nothing",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 32.21,
-        "Down": 0,
-        "Left": 0
+        "Up": 50.569,
+        "Right": 12.482,
+        "Down": -38.562,
+        "Left": 26.632
       }
     },
     {
@@ -3147,21 +3631,21 @@
       "Vision": "Up: GreenApple | Right: RedApple | Down: DangerAt1 | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 3.732,
-        "Right": 0,
-        "Down": 0,
-        "Left": 0
+        "Up": 46.124,
+        "Right": 3.592,
+        "Down": -17.195,
+        "Left": -23.428
       }
     },
     {
       "Key": 582,
       "Vision": "Up: GreenApple | Right: RedApple | Down: DangerAt1 | Left: DangerAt2",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 13.358,
-        "Down": 0,
-        "Left": 0
+        "Up": 43.193,
+        "Right": 5.253,
+        "Down": -20.476,
+        "Left": 9.592
       }
     },
     {
@@ -3169,20 +3653,31 @@
       "Vision": "Up: GreenApple | Right: RedApple | Down: DangerAt1 | Left: GreenApple",
       "BestMove": "Up",
       "QValues": {
-        "Up": 7.876,
-        "Right": 0,
-        "Down": 0,
+        "Up": 45.812,
+        "Right": 1.581,
+        "Down": -20.476,
         "Left": 0
       }
     },
     {
-      "Key": 600,
-      "Vision": "Up: GreenApple | Right: GreenApple | Down: Nothing | Left: Nothing",
-      "BestMove": "Up",
+      "Key": 586,
+      "Vision": "Up: GreenApple | Right: RedApple | Down: DangerAt2 | Left: DangerAt1",
+      "BestMove": "Right",
       "QValues": {
-        "Up": 0.64,
+        "Up": 3.722,
+        "Right": 22.027,
+        "Down": 5.249,
+        "Left": -5
+      }
+    },
+    {
+      "Key": 596,
+      "Vision": "Up: GreenApple | Right: RedApple | Down: GreenApple | Left: DangerAt1",
+      "BestMove": "Down",
+      "QValues": {
+        "Up": 0,
         "Right": 0,
-        "Down": 0,
+        "Down": 43.501,
         "Left": 0
       }
     },
@@ -3191,10 +3686,10 @@
       "Vision": "Up: GreenApple | Right: GreenApple | Down: Nothing | Left: DangerAt1",
       "BestMove": "Up",
       "QValues": {
-        "Up": 27.712,
-        "Right": 0,
-        "Down": -0.017,
-        "Left": -13.55
+        "Up": 46.256,
+        "Right": 39.701,
+        "Down": 29.914,
+        "Left": -49.812
       }
     },
     {
@@ -3202,43 +3697,54 @@
       "Vision": "Up: GreenApple | Right: GreenApple | Down: DangerAt1 | Left: Nothing",
       "BestMove": "Up",
       "QValues": {
-        "Up": 33.178,
-        "Right": 6.639,
-        "Down": -13.55,
-        "Left": 1.628
+        "Up": 47.168,
+        "Right": 41.567,
+        "Down": -49.848,
+        "Left": 29.318
       }
     },
     {
       "Key": 606,
       "Vision": "Up: GreenApple | Right: GreenApple | Down: DangerAt1 | Left: DangerAt1",
-      "BestMove": "Right",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 10.225,
-        "Down": 0,
-        "Left": 0
+        "Up": 45.367,
+        "Right": 37.429,
+        "Down": -48.748,
+        "Left": -48.748
       }
     },
     {
       "Key": 607,
       "Vision": "Up: GreenApple | Right: GreenApple | Down: DangerAt1 | Left: DangerAt2",
+      "BestMove": "Up",
+      "QValues": {
+        "Up": 46.142,
+        "Right": 34.24,
+        "Down": -41.661,
+        "Left": 13.742
+      }
+    },
+    {
+      "Key": 608,
+      "Vision": "Up: GreenApple | Right: GreenApple | Down: DangerAt1 | Left: RedApple",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 10.053,
-        "Down": 0,
-        "Left": 0
+        "Up": 3.915,
+        "Right": 47.371,
+        "Down": -5,
+        "Left": 1.999
       }
     },
     {
       "Key": 611,
       "Vision": "Up: GreenApple | Right: GreenApple | Down: DangerAt2 | Left: DangerAt1",
-      "BestMove": "Down",
+      "BestMove": "Up",
       "QValues": {
-        "Up": 0,
-        "Right": 0,
-        "Down": 8.609,
-        "Left": 0
+        "Up": 45.841,
+        "Right": 32.77,
+        "Down": 17.984,
+        "Left": -35.879
       }
     },
     {
@@ -3246,10 +3752,10 @@
       "Vision": "Up: GreenApple | Right: GreenApple | Down: RedApple | Left: DangerAt1",
       "BestMove": "Right",
       "QValues": {
-        "Up": 0,
-        "Right": 1.559,
-        "Down": 0,
-        "Left": 0
+        "Up": 3.373,
+        "Right": 45.915,
+        "Down": -0.209,
+        "Left": -9.5
       }
     }
   ]

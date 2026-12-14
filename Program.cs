@@ -6,6 +6,7 @@ namespace Learn2Slither
     class Program
     {
         private const int MaxSessionSteps = 10000;
+        private const int MaxStepsWithoutGreenApple = 100;
 
         static void Main(string[] args)
         {
@@ -56,15 +57,19 @@ namespace Learn2Slither
         private static void RunHeadless(RunOptions options, Game game, Interpreter interpreter, Agent agent, TrainingMetrics metrics, bool isTraining)
         {
             int currentDuration = 0;
+            int stepsWithoutGreenApple = 0;
 
             while (metrics.Episode < options.Sessions)
             {
                 int boardState = interpreter.GetState(game);
                 Direction action = agent.getAction(boardState);
                 GameStatus status = game.ManageGame(action);
-                double reward = interpreter.GetReward(status);
+                stepsWithoutGreenApple = status == GameStatus.EatGreenApple ? 0 : stepsWithoutGreenApple + 1;
+                bool starved = stepsWithoutGreenApple >= MaxStepsWithoutGreenApple;
+                double reward = starved ? interpreter.GetReward(GameStatus.GameOver) : interpreter.GetReward(status);
                 bool isDone = status == GameStatus.GameOver ||
                               game.snake.Body.Count == 0 ||
+                              starved ||
                               currentDuration + 1 >= MaxSessionSteps;
                 int nextState = isDone ? 0 : interpreter.GetState(game);
 
@@ -87,6 +92,7 @@ namespace Learn2Slither
                     metrics.Epsilon = agent.epsilon;
                     game = new Game();
                     currentDuration = 0;
+                    stepsWithoutGreenApple = 0;
                 }
             }
 
@@ -102,6 +108,7 @@ namespace Learn2Slither
             float moveTimer = 0f;
             float moveInterval = 0.001f;
             int currentDuration = 0;
+            int stepsWithoutGreenApple = 0;
 
             while (!Raylib.WindowShouldClose() && metrics.Episode < options.Sessions)
             {
@@ -137,9 +144,12 @@ namespace Learn2Slither
                     int boardState = interpreter.GetState(game);
                     Direction action = agent.getAction(boardState);
                     GameStatus status = game.ManageGame(action);
-                    double reward = interpreter.GetReward(status);
+                    stepsWithoutGreenApple = status == GameStatus.EatGreenApple ? 0 : stepsWithoutGreenApple + 1;
+                    bool starved = stepsWithoutGreenApple >= MaxStepsWithoutGreenApple;
+                    double reward = starved ? interpreter.GetReward(GameStatus.GameOver) : interpreter.GetReward(status);
                     isDone = status == GameStatus.GameOver ||
                              game.snake.Body.Count == 0 ||
+                             starved ||
                              currentDuration + 1 >= MaxSessionSteps;
                     int nextState = isDone ? 0 : interpreter.GetState(game);
 
@@ -165,6 +175,7 @@ namespace Learn2Slither
                         metrics.Episode++;
                         game = new Game();
                         currentDuration = 0;
+                        stepsWithoutGreenApple = 0;
                     }
                 }
 

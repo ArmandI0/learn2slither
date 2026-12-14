@@ -3,8 +3,8 @@
 ## Entraîner ou évaluer le serpent
 
 ```bash
-./snake -sessions 10 -save models/10sess.txt -visual off
-./snake -visual on -load models/100sess.txt -sessions 10 -dontlearn -step-by-step
+dotnet run -sessions 10 -save models/10sess.txt -visual off
+dotnet run -visual on -load models/100sess.txt -sessions 10 -dontlearn -step-by-step
 ```
 
 Options disponibles :
@@ -14,6 +14,8 @@ Options disponibles :
 - `-visual <on|off>` : activation ou désactivation de Raylib.
 - `-dontlearn` : désactive les mises à jour de l'agent.
 - `-step-by-step` : avance pas à pas avec la touche flèche droite en mode visuel.
+
+Une partie prend fin après 500 déplacements sans manger de pomme verte (en plus de la collision ou de la limite absolue de 10 000 déplacements). Ce timeout reçoit la même pénalité que la mort et le compteur est réinitialisé à chaque nouvelle partie.
 
 ## Commandes dotnet utiles:
 
