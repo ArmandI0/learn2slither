@@ -10,9 +10,16 @@ namespace Learn2Slither
 
         static void Main(string[] args)
         {
+            if (args.Length == 0)
+            {
+                PrintUsage();
+                return;
+            }
+
             if (!TryParseArguments(args, out RunOptions options, out string? error))
             {
-                Console.WriteLine(error);
+                if (!string.IsNullOrEmpty(error))
+                    Console.WriteLine(error);
                 PrintUsage();
                 return;
             }
@@ -63,6 +70,7 @@ namespace Learn2Slither
             {
                 int boardState = interpreter.GetState(game);
                 Direction action = agent.getAction(boardState);
+                interpreter.PrintVision(game, action);
                 GameStatus status = game.ManageGame(action);
                 stepsWithoutGreenApple = status == GameStatus.EatGreenApple ? 0 : stepsWithoutGreenApple + 1;
                 bool starved = stepsWithoutGreenApple >= MaxStepsWithoutGreenApple;
@@ -103,6 +111,7 @@ namespace Learn2Slither
 
         private static void RunVisual(RunOptions options, Game game, Interpreter interpreter, Agent agent, TrainingMetrics metrics, bool isTraining)
         {
+            Raylib.SetTraceLogLevel(TraceLogLevel.None);
             var window = new ManageWindow();
             bool stepByStep = options.StepByStep;
             float moveTimer = 0f;
@@ -143,7 +152,20 @@ namespace Learn2Slither
                 {
                     int boardState = interpreter.GetState(game);
                     Direction action = agent.getAction(boardState);
+                    metrics.WasExploration = agent.WasExploration;
+                    var qValues = agent.GetQValues(boardState);
+                    metrics.QUp = qValues.Up;
+                    metrics.QDown = qValues.Down;
+                    metrics.QLeft = qValues.Left;
+                    metrics.QRight = qValues.Right;
+                    metrics.CurrentAction = action;
+                    interpreter.PrintVision(game, action);
                     GameStatus status = game.ManageGame(action);
+                    if (status == GameStatus.EatGreenApple)
+                        metrics.GreenApples++;
+                    else if (status == GameStatus.EatRedApple)
+                        metrics.RedApples++;
+
                     stepsWithoutGreenApple = status == GameStatus.EatGreenApple ? 0 : stepsWithoutGreenApple + 1;
                     bool starved = stepsWithoutGreenApple >= MaxStepsWithoutGreenApple;
                     double reward = starved ? interpreter.GetReward(GameStatus.GameOver) : interpreter.GetReward(status);
@@ -174,6 +196,8 @@ namespace Learn2Slither
                         metrics.Epsilon = agent.epsilon;
                         metrics.Episode++;
                         game = new Game();
+                        metrics.GreenApples = 0;
+                        metrics.RedApples = 0;
                         currentDuration = 0;
                         stepsWithoutGreenApple = 0;
                     }

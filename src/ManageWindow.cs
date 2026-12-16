@@ -186,9 +186,6 @@ namespace Learn2Slither.src
 
             // 4. Section Paramètres RL + barre visuelle pour Epsilon
             DrawSectionTitle("AGENT & HYPERPARAMETRES", contentX, ref y);
-            DrawStatLine("Etats appris :", $"{m.KnownStatesCount}", contentX, contentWidth, ref y, Color.SkyBlue);
-            DrawStatLine("Alpha (LR) :", $"{m.Alpha:F3}", contentX, contentWidth, ref y, Color.LightGray);
-            DrawStatLine("Gamma :", $"{m.Gamma:F3}", contentX, contentWidth, ref y, Color.LightGray);
             DrawStatLine("Epsilon :", $"{m.Epsilon:P1}", contentX, contentWidth, ref y, Color.Gold);
 
             // Jauge d'exploration (Epsilon)
@@ -205,10 +202,10 @@ namespace Learn2Slither.src
             y += 10;
 
             // Affichage des 4 valeurs Q de l'état courant
-            DrawQValueBar("UP", m.QUp, contentX, contentWidth, ref y);
-            DrawQValueBar("DOWN", m.QDown, contentX, contentWidth, ref y);
-            DrawQValueBar("LEFT", m.QLeft, contentX, contentWidth, ref y);
-            DrawQValueBar("RIGHT", m.QRight, contentX, contentWidth, ref y);
+            DrawQValueBar("UP", m.QUp, m.CurrentAction == Direction.Up, contentX, contentWidth, ref y);
+            DrawQValueBar("DOWN", m.QDown, m.CurrentAction == Direction.Down, contentX, contentWidth, ref y);
+            DrawQValueBar("LEFT", m.QLeft, m.CurrentAction == Direction.Left, contentX, contentWidth, ref y);
+            DrawQValueBar("RIGHT", m.QRight, m.CurrentAction == Direction.Right, contentX, contentWidth, ref y);
 
             // 6. Pied de panneau : Raccourcis clavier utiles
             int footerY = windowsSize - 75;
@@ -235,12 +232,15 @@ namespace Learn2Slither.src
             y += 26;
         }
 
-        private static void DrawQValueBar(string dir, double qVal, int x, int width, ref int y)
+        private static void DrawQValueBar(string dir, double qVal, bool isCurrentAction, int x, int width, ref int y)
         {
-            Color valColor = qVal > 0 ? Color.Green : (qVal < 0 ? Color.Red : Color.Gray);
+            Color valColor = isCurrentAction
+                ? Color.Gold
+                : qVal > 0 ? Color.Green : (qVal < 0 ? Color.Red : Color.Gray);
             string text = $"{qVal:+0.00;-0.00;0.00}";
 
-            Raylib.DrawText(dir, x, y, 16, Color.LightGray);
+            Raylib.DrawText(isCurrentAction ? $"> {dir}" : dir, x, y, 16,
+                isCurrentAction ? Color.Gold : Color.LightGray);
             int valWidth = Raylib.MeasureText(text, 16);
             Raylib.DrawText(text, x + width - valWidth, y, 16, valColor);
             y += 22;
@@ -271,6 +271,7 @@ namespace Learn2Slither.src
         public double QDown { get; set; }
         public double QLeft { get; set; }
         public double QRight { get; set; }
+        public Direction? CurrentAction { get; set; }
 
         // Mode & vitesse
         public int TargetFps { get; set; } = 60;

@@ -1,4 +1,3 @@
-
 using System.ComponentModel;
 using System.Data;
 using System.Text.Json;
@@ -72,6 +71,8 @@ namespace Learn2Slither.src
         private double gamma = 0.95;  // Importance des récompenses futures
 
         public double epsilon => _epsilon;
+        public bool WasExploration { get; private set; }
+
         public void Update(int state, Direction action, double reward, int nextState, bool gameOver = false)
         {
             QElement currentQ = GetOrCreate(state);
@@ -94,7 +95,8 @@ namespace Learn2Slither.src
         public Direction getAction(int state)
         {
             QElement current = GetOrCreate(state);
-            if (Random.Shared.NextDouble() < _epsilon)
+            WasExploration = Random.Shared.NextDouble() < _epsilon;
+            if (WasExploration)
             {
                 return (Direction)Random.Shared.Next(0, 4);
             }
@@ -112,7 +114,7 @@ namespace Learn2Slither.src
 
         private QElement GetOrCreate(int state)
         {
-            if (!_stateList.TryGetValue(state, out QElement element))
+            if (!_stateList.TryGetValue(state, out var element))
             {
                 element = new QElement();
                 _stateList[state] = element;
@@ -237,6 +239,14 @@ namespace Learn2Slither.src
         public void SetEpsilon(double value)
         {
             _epsilon = Math.Clamp(value, 0.0, 1.0);
+        }
+
+        public (double Up, double Down, double Left, double Right) GetQValues(int state)
+        {
+            if (!_stateList.TryGetValue(state, out var qValues))
+                return (0, 0, 0, 0);
+
+            return (qValues.Up, qValues.Down, qValues.Left, qValues.Right);
         }
     }
 }
